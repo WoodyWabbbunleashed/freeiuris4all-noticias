@@ -1,0 +1,33 @@
+# Tarea diaria: recoge los titulares (noticias.py) y guarda noticias.json en este repositorio.
+# La web https://freeiurisesp-3fec0.web.app/noticias/ lee ese JSON directamente de aquí.
+name: Noticias
+
+on:
+  schedule:
+    - cron: "15 6 * * *"     # todos los días a las 06:15 UTC (07:15 en invierno, 08:15 en verano, hora de Madrid)
+  workflow_dispatch:          # botón «Run workflow» para lanzarla a mano
+  push:                       # y cada vez que se sube un cambio del programa (así arranca sola la primera vez)
+    paths: ["noticias.py", ".github/workflows/noticias.yml"]
+
+permissions:
+  contents: write             # solo para guardar noticias.json en este mismo repositorio
+
+concurrency: noticias         # nunca dos a la vez
+
+jobs:
+  noticias:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recoger titulares
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}   # opcional: si el secreto no existe, llega vacío y no hay resúmenes
+        run: python3 noticias.py noticias.json        # Python 3 de serie en ubuntu-latest; solo biblioteca estándar
+      - name: Guardar noticias.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add noticias.json
+          git diff --cached --quiet || git commit -m "Noticias $(date -u +%F)"
+          git push
