@@ -42,9 +42,13 @@ FUENTES = [
     ("economicas", "Europa Press", "https://www.europapress.es/rss/rss.aspx?ch=00136", None),
     ("tecnologicas", "Xataka", "https://www.xataka.com/feedburner.xml", None),
     ("tecnologicas", "Europa Press", "https://www.europapress.es/rss/rss.aspx?ch=00564", None),
+    ("tecnologicas", "The Verge (EN)", "https://www.theverge.com/rss/tech/index.xml", None),
+    ("tecnologicas", "Ars Technica (EN)", "https://feeds.arstechnica.com/arstechnica/technology-lab", None),
     # Solo inteligencia artificial (08/12/2026): canales temáticos de IA; robots.txt de ambos lo permite (comprobado).
     ("ia", "Xataka", "https://www.xataka.com/tag/inteligencia-artificial/rss2.xml", None),
     ("ia", "Hipertextual", "https://hipertextual.com/inteligencia-artificial/feed/", None),
+    ("ia", "TechCrunch (EN)", "https://techcrunch.com/category/artificial-intelligence/feed/", None),
+    ("ia", "MIT Technology Review (EN)", "https://www.technologyreview.com/topic/artificial-intelligence/feed", None),
 ]
 
 GROQ_URL = "https://api.groq.com/openai/v1/chat/completions"
