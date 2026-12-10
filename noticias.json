@@ -1,7 +1,42 @@
 {
- "actualizado": "2026-12-10T03:50:03+00:00",
+ "actualizado": "2026-12-10T08:07:13+00:00",
  "fuentes_caidas": [],
  "noticias": [
+  {
+   "titular": "Letterboxd ya tiene dueño: el New York Times compra por 330 millones la última red social libre de cuotas y algoritmos",
+   "enlace": "https://www.xataka.com/cine-y-tv/letterboxd-tiene-dueno-new-york-times-compra-330-millones-ultima-red-social-libre-cuotas-algoritmos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-10T07:57:23+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Una transportista que llevaba 24.000 litros de lambrusco descubre que se han contaminado de aceite por una avería: la Justicia obliga a Mapfre a indemnizar con el valor del vino",
+   "enlace": "https://www.xataka.com/magnet/transportista-que-llevaba-24-000-litros-lambrusco-descubre-que-se-han-contaminado-aceite-averia-justicia-obliga-a-mapfre-a-indemnizar-valor-vino",
+   "fuente": "Xataka",
+   "fecha": "2026-12-10T07:37:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Amazon ya prueba robots de reparto capaces de bajar de las furgonetas y subir escaleras",
+   "enlace": "https://www.xataka.com/robotica-e-ia/amazon-prueba-robots-reparto-capaces-bajar-furgonetas-subir-escaleras",
+   "fuente": "Xataka",
+   "fecha": "2026-12-10T07:31:23+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Microsoft alerta de que los agentes de IA han empezado a hablar entre ellos en un idioma que no entendemos. Se llama \"neuralese\"",
+   "enlace": "https://www.xataka.com/robotica-e-ia/microsoft-alerta-que-agentes-ia-han-empezado-a-hablar-ellos-idioma-que-no-entendemos-se-llama-neuralese",
+   "fuente": "Xataka",
+   "fecha": "2026-12-10T07:01:19+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Llega a Action, por menos de 20 euros, la solución a un problema muy común en casas con chimenea de leña o pellets",
+   "enlace": "https://www.xataka.com/seleccion/action-tiene-ayer-19-95-euros-solucion-a-problema-muy-comun-casas-chimenea-lena-pellets",
+   "fuente": "Xataka",
+   "fecha": "2026-12-10T06:15:00+00:00",
+   "categoria": "tecnologicas"
+  },
   {
    "titular": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
    "enlace": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
@@ -57,6 +92,13 @@
    "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-09T21:48:56+00:00",
    "categoria": "ia"
+  },
+  {
+   "titular": "Baseus’ solar-powered dash cam watches your parked car for two weeks, inside and out",
+   "enlace": "https://www.theverge.com/tech/1053106/baseus-security-v2-pro-dash-cam-4k-parking-sentry-solar-powered",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T21:30:20+00:00",
+   "categoria": "tecnologicas"
   },
   {
    "titular": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
@@ -136,10 +178,10 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Lidl tiene, desde el viernes 11 por 3,99 euros, un accesorio imprescindible para controlar la humedad de casa en invierno",
+   "titular": "Llega a Lidl, el viernes 11 de diciembre, este accesorio imprescindible (por menos de 4 euros) para controlar la humedad de casa",
    "enlace": "https://www.xataka.com/seleccion/lidl-tiene-viernes-11-3-99-euros-accesorio-imprescindible-para-controlar-humedad-casa-invierno",
    "fuente": "Xataka",
-   "fecha": "2026-12-09T19:16:55+00:00",
+   "fecha": "2026-12-09T19:15:00+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -178,10 +220,10 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "La guirnalda navideña perfecta para iluminar tu balcón o terraza esta Navidad sin gastar de más en la factura",
+   "titular": "Solar y recargable por USB-C: esta guirnalda es perfecta para iluminar tu hogar en Navidad sin pagar más en la factura",
    "enlace": "https://www.xataka.com/seleccion/guirnalda-navidena-perfecta-para-iluminar-tu-balcon-terraza-esta-navidad-gastar-factura",
    "fuente": "Xataka",
-   "fecha": "2026-12-09T18:16:59+00:00",
+   "fecha": "2026-12-09T18:15:00+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -297,10 +339,10 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "Las mejores ofertas de la promo de Navidad de AliExpress hoy, 9 de diciembre: consolas, relojes Garmin y más con envío desde España",
+   "titular": "Nintendo Switch 2 por menos de 340 euros, relojes Garmin, tablets y más: las mejores ofertas del día de AliExpress",
    "enlace": "https://www.xataka.com/seleccion/mejores-ofertas-promo-navidad-aliexpress-hoy-9-diciembre-consolas-relojes-garmin-envio-espana",
    "fuente": "Xataka",
-   "fecha": "2026-12-09T16:16:53+00:00",
+   "fecha": "2026-12-09T16:15:00+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -346,32 +388,11 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "Renfe, Iryo y Ouigo ya venden billetes para el AVE a Andalucía el 17 de diciembre. El problema es que nadie sabe qué día volverán los trenes",
-   "enlace": "https://www.xataka.com/movilidad/renfe-iryo-ouigo-venden-billetes-para-ave-a-andalucia-17-diciembre-problema-que-nadie-sabe-que-dia-volveran-trenes",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T15:29:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
    "enlace": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
    "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-09T15:25:26+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "El actor Donald Sutherland, tras recibir su Oscar: \"No me lo merezco, pero tengo artritis, y tampoco me merezco eso\"",
-   "enlace": "https://www.xataka.com/cine-y-tv/actor-donald-sutherland-recibir-su-oscar-no-me-merezco-tengo-artritis-tampoco-me-merezco-eso",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T15:19:30+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Hoy en Aldi el colchón para el sofá que te hace masajes mientras ves la tele",
-   "enlace": "https://www.xataka.com/seleccion/hoy-aldi-colchon-para-sofa-que-te-hace-masajes-ves-tele",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T15:00:59+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
@@ -407,13 +428,6 @@
    "fuente": "MIT Technology Review (EN)",
    "fecha": "2026-12-09T14:22:13+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "Ya en Action la solución barata para encender y apagar las luces de Navidad (o pequeños electrodomésticos) desde el sofá",
-   "enlace": "https://www.xataka.com/seleccion/action-solucion-para-encender-apagar-luces-navidad-pequenos-electrodomesticos-9-euros",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T14:16:56+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
@@ -526,13 +540,6 @@
    "fuente": "Europa Press",
    "fecha": "2026-12-09T09:32:02+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "Google lanza Nano Banana 3, su nuevo modelo con edición precisa de objetos, por capas y creación de fondos transparentes",
-   "enlace": "https://www.europapress.es/portaltic/sector/noticia-google-lanza-nano-banana-nuevo-modelo-edicion-precisa-objetos-capas-creacion-fondos-transparentes-20261209102458.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-09T09:24:58+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "El coste por hora trabajada sube un 2,8% en el tercer trimestre, su menor alza en un año",
@@ -902,13 +909,6 @@
    "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
    "fuente": "Xataka",
    "fecha": "2026-12-06T14:30:25+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "He encontrado la mejor manera de organizar el amigo invisible: dejar toda la planificación en manos de mi agente",
-   "enlace": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
-   "fuente": "Xataka",
-   "fecha": "2026-12-06T13:00:00+00:00",
    "categoria": "ia"
   }
  ]
