@@ -1,7 +1,140 @@
 {
- "actualizado": "2026-12-09T19:24:47+00:00",
+ "actualizado": "2026-12-10T03:50:03+00:00",
  "fuentes_caidas": [],
  "noticias": [
+  {
+   "titular": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+   "enlace": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-10T02:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "La jubilación anticipada en 2027 puede costarle hasta casi 400 euros al mes en su pensión",
+   "enlace": "https://www.expansion.com/economia/2026/12/10/jubilacion-anticipada-2027-costarle-400-euros-mes-pension.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-10T00:56:48+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Nvidia just issued a slew of new warnings about problems with its business",
+   "enlace": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-10T00:38:14+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Trampa en Guernica del independentismo a la izquierda nacional",
+   "enlace": "https://www.expansion.com/economia/2026/12/10/trampa-guernica-independentismo-izquierda-nacional.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T23:55:41+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Europa lleva años intentando limitar el poder de las big tech. Amazon y Microsoft se han hecho con las llaves de su nube",
+   "enlace": "https://www.xataka.com/empresas-y-economia/europa-lleva-anos-intentando-limitar-poder-big-tech-amazon-microsoft-se-han-hecho-llaves-su-nube",
+   "fuente": "Xataka",
+   "fecha": "2026-12-09T23:02:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Former product chief at X launches trust infrastructure startup called Foil",
+   "enlace": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T22:26:39+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+   "enlace": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T22:19:32+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "enlace": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T21:48:56+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+   "enlace": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T21:17:22+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Europa se ha asomado esta semana a un \"apagón\". La pregunta es si debemos culpar a las nucleares o a las renovables",
+   "enlace": "https://www.xataka.com/energia/crisis-electrica-europea-7-diciembre-fallaron-nucleares-francesas-quedo-al-descubierto-vulnerabilidad-sistema-energetico-aleman",
+   "fuente": "Xataka",
+   "fecha": "2026-12-09T21:00:54+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Just how shady is Trump’s Nvidia stock?",
+   "enlace": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T20:54:12+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+   "enlace": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T20:53:13+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Microsoft is on a mission to improve PC gaming with Windows",
+   "enlace": "https://www.theverge.com/tech/1052717/microsoft-windows-pc-gaming-improvements-2027",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T20:06:01+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "AI’s Jevons paradox may be losing steam",
+   "enlace": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T20:04:30+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "YouTube now shows different thumbnails to different people",
+   "enlace": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T19:47:51+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La Cámara de Representantes evita el cierre del Gobierno de EEUU con un proyecto de financiación temporal",
+   "enlace": "https://www.expansion.com/economia/2026/12/09/camara-representantes-evita-cierre-gobierno-eeuu-proyecto-financiacion-temporal.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-09T19:45:03+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "El ube latte es la nueva bebida de moda. Los estudios sobre sus propiedades tienen una pega importante",
+   "enlace": "https://www.xataka.com/medicina-y-salud/ube-latte-nueva-bebida-moda-estudios-sus-propiedades-tienen-pega-importante",
+   "fuente": "Xataka",
+   "fecha": "2026-12-09T19:30:52+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+   "enlace": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+   "fuente": "Ars Technica (EN)",
+   "fecha": "2026-12-09T19:24:38+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Escrivá (Banco de España) pide reforzar la actual senda de deuda y déficit público de España",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-escriva-banco-espana-pide-reforzar-actual-senda-deuda-deficit-publico-espana-20261209201845.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-09T19:18:45+00:00",
+   "categoria": "economicas"
+  },
   {
    "titular": "Lidl tiene, desde el viernes 11 por 3,99 euros, un accesorio imprescindible para controlar la humedad de casa en invierno",
    "enlace": "https://www.xataka.com/seleccion/lidl-tiene-viernes-11-3-99-euros-accesorio-imprescindible-para-controlar-humedad-casa-invierno",
@@ -10,7 +143,7 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "La Fed opta por subir los tipos en 25 puntos en su segundo incremento del año",
+   "titular": "La Fed opta por subir los tipos en 25 puntos básicos en su segundo incremento del año",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-fed-opta-subir-tipos-25-puntos-segundo-incremento-ano-20261209200317.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-09T19:03:17+00:00",
@@ -21,6 +154,27 @@
    "enlace": "https://www.xataka.com/ecologia-y-naturaleza/durante-siglos-hemos-pensado-que-no-hay-nada-efimero-que-mariposa-no-teniamos-manera-saber-su-edad",
    "fuente": "Xataka",
    "fecha": "2026-12-09T19:00:58+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Claude’s new explore page will let you find artifacts created by your colleagues",
+   "enlace": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T19:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+   "enlace": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T18:20:18+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Kodak brings back microfilm as a backup against digital data loss",
+   "enlace": "https://www.theverge.com/tech/1053033/kodak-brings-back-microfilm-as-a-backup-against-digital-data-loss",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T18:19:40+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -38,10 +192,38 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Los televisores OLED han revelado un nuevo problema demás del quemado de la pantalla: sus bordes se pudren",
+   "titular": "Los televisores OLED han revelado un nuevo problema además del quemado de la pantalla: sus bordes se pudren",
    "enlace": "https://www.xataka.com/televisores/televisores-oled-han-revelado-nuevo-problema-demas-quemado-pantalla-sus-bordes-se-pudren",
    "fuente": "Xataka",
-   "fecha": "2026-12-09T18:00:44+00:00",
+   "fecha": "2026-12-09T18:00:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+   "enlace": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T17:50:19+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Xbox now lets you create custom Dynamic Backgrounds with a Windows app",
+   "enlace": "https://www.theverge.com/news/1053008/xbox-custom-dynamic-backgrounds-app-windows",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T17:48:20+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+   "enlace": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T17:47:47+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "The transition to post-quantum cryptography is urgent but confusing",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T17:34:17+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -80,11 +262,32 @@
    "categoria": "tecnologicas"
   },
   {
+   "titular": "The 6G hype cycle has just begun",
+   "enlace": "https://www.theverge.com/tech/1052944/fcc-6g-now-hype-cycle",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T17:07:23+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+   "enlace": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T17:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
    "titular": "El giro político en España abre un ciclo electoral europeo de 2027 que amenaza los grandes pactos de la UE",
    "enlace": "https://www.europapress.es/economia/noticia-giro-politico-espana-abre-ciclo-electoral-europeo-2027-amenaza-grandes-pactos-ue-20261209175833.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-09T16:58:33+00:00",
    "categoria": "economicas"
+  },
+  {
+   "titular": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+   "enlace": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T16:30:00+00:00",
+   "categoria": "ia"
   },
   {
    "titular": "Audi quiere despedir a 20.000 empleados en Alemania y bajar el salario un 20% a los que se queden",
@@ -150,6 +353,13 @@
    "categoria": "tecnologicas"
   },
   {
+   "titular": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+   "enlace": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T15:25:26+00:00",
+   "categoria": "ia"
+  },
+  {
    "titular": "El actor Donald Sutherland, tras recibir su Oscar: \"No me lo merezco, pero tengo artritis, y tampoco me merezco eso\"",
    "enlace": "https://www.xataka.com/cine-y-tv/actor-donald-sutherland-recibir-su-oscar-no-me-merezco-tengo-artritis-tampoco-me-merezco-eso",
    "fuente": "Xataka",
@@ -171,11 +381,32 @@
    "categoria": "ia"
   },
   {
+   "titular": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+   "enlace": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+   "fuente": "MIT Technology Review (EN)",
+   "fecha": "2026-12-09T14:54:05+00:00",
+   "categoria": "ia"
+  },
+  {
    "titular": "El shock chino 2.0 está sacudiendo el comercio mundial",
    "enlace": "https://www.expansion.com/economia/financial-times/2026/12/09/shock-chino-2-0-sacudiendo-comercio-mundial.html",
    "fuente": "Expansión",
    "fecha": "2026-12-09T14:38:09+00:00",
    "categoria": "economicas"
+  },
+  {
+   "titular": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+   "enlace": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T14:30:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Fraud prevention as a catalyst for growth",
+   "enlace": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+   "fuente": "MIT Technology Review (EN)",
+   "fecha": "2026-12-09T14:22:13+00:00",
+   "categoria": "ia"
   },
   {
    "titular": "Ya en Action la solución barata para encender y apagar las luces de Navidad (o pequeños electrodomésticos) desde el sofá",
@@ -192,18 +423,18 @@
    "categoria": "ia"
   },
   {
-   "titular": "A precio de outlet este proyector con Google TV, altavoces Harman Kardon y batería para ver pelis en casa o fuera de ella",
-   "enlace": "https://www.xataka.com/seleccion/a-precio-outlet-este-proyector-google-tv-altavoces-harman-kardon-bateria-para-ver-pelis-casa-fuera-ella",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T14:00:52+00:00",
+   "titular": "Spotify added a new catalog of unlimited audiobooks",
+   "enlace": "https://www.theverge.com/tech/1052759/spotify-unlimited-listening-catalog-audiobooks-plus-subscribers",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-09T14:09:16+00:00",
    "categoria": "tecnologicas"
   },
   {
-   "titular": "España tenía todo preparado para presentar un submarino que no tiene nadie. Todo menos el acuerdo entre quienes lo fabrican y quienes lo reciben",
-   "enlace": "https://www.xataka.com/magnet/espana-tenia-todo-preparado-para-presentar-submarino-que-no-tiene-nadie-todo-acuerdo-quienes-fabrican-quienes-reciben",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T13:52:00+00:00",
-   "categoria": "tecnologicas"
+   "titular": "This tiny pink gadget from Amazon listened to my conversations for 4 days, and everyone else’s too",
+   "enlace": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-09T14:00:00+00:00",
+   "categoria": "ia"
   },
   {
    "titular": "Bruselas presiona a la empresa europea con aranceles e incentivos para que diversifique proveedores",
@@ -211,13 +442,6 @@
    "fuente": "Expansión",
    "fecha": "2026-12-09T13:51:21+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "Brad Pitt sobre ser actor: \"Es muy intenso, trabajamos 14 horas al día durante meses y luego podemos relajarnos un poco\"",
-   "enlace": "https://www.xataka.com/cine-y-tv/brad-pitt-ser-actor-muy-intenso-trabajamos-14-horas-al-dia-durante-meses-luego-podemos-relajarnos-poco",
-   "fuente": "Xataka",
-   "fecha": "2026-12-09T13:46:56+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "Pensaba que una lavadora con IA era una tontería, pero el ecosistema de Samsung me ha cambiado la vida",
@@ -244,6 +468,13 @@
    "titular": "He usado una RTX 5090 durante un mes solo para IA: es hoy la mejor forma de tener una IA local potente y muy, muy rápida",
    "enlace": "https://www.xataka.com/analisis/he-usado-rtx-5090-durante-mes-solo-para-ia-hoy-mejor-forma-tener-ia-local-potente-muy-muy-rapida",
    "fuente": "Xataka",
+   "fecha": "2026-12-09T12:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+   "enlace": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+   "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-09T12:00:00+00:00",
    "categoria": "ia"
   },
@@ -405,6 +636,13 @@
    "sin_fecha": true
   },
   {
+   "titular": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
+   "enlace": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-08T23:54:44+00:00",
+   "categoria": "ia"
+  },
+  {
    "titular": "Riesgo de 'shutdown': La Administración de EEUU, de nuevo al filo de la parálisis",
    "enlace": "https://www.expansion.com/economia/2026/12/09/riesgo-shutdown-administracion-eeuu-nuevo-filo-paralisis.html",
    "fuente": "Expansión",
@@ -440,6 +678,13 @@
    "categoria": "economicas"
   },
   {
+   "titular": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+   "enlace": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-08T23:06:51+00:00",
+   "categoria": "ia"
+  },
+  {
    "titular": "Ley Foral 17/2026, de 5 de noviembre, de concesión de un suplemento de crédito por importe de 346.333,00 euros y de un crédito extraordinario por importe total de 5.271.250,00 euros en varios departamentos del Gobierno de Navarra en el Presupuesto de 2026.",
    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25834",
    "fuente": "BOE",
@@ -452,6 +697,13 @@
    "fuente": "BOE",
    "fecha": "2026-12-08T23:00:00+00:00",
    "categoria": "juridicas"
+  },
+  {
+   "titular": "Concept raises $18M to teach AI agents how to be good coworkers",
+   "enlace": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-08T20:32:13+00:00",
+   "categoria": "ia"
   },
   {
    "titular": "Feijóo priorizará perfiles técnicos para las áreas económicas del futuro Gobierno",
@@ -489,6 +741,13 @@
    "categoria": "economicas"
   },
   {
+   "titular": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+   "enlace": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+   "fuente": "MIT Technology Review (EN)",
+   "fecha": "2026-12-08T17:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
    "titular": "Airbus supera el 50% de su primer tramo del programa de recompra de más de 5.000 millones",
    "enlace": "https://www.europapress.es/economia/noticia-airbus-supera-50-primer-tramo-programa-recompra-mas-5000-millones-20261208174548.html",
    "fuente": "Europa Press",
@@ -501,13 +760,6 @@
    "fuente": "Europa Press",
    "fecha": "2026-12-08T16:24:36+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "TeamViewer urge a actualizar su software por una vulnerabilidad que permitiría controlar el dispositivo del usuario",
-   "enlace": "https://www.europapress.es/portaltic/ciberseguridad/noticia-teamviewer-urge-actualizar-software-vulnerabilidad-permitiria-controlar-dispositivo-usuario-20261208164414.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-08T15:44:14+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "Hyatt incorpora tres resorts de Grupo Hotelero Santa Fe en México a su marca Unscripted by Hyatt",
@@ -604,31 +856,24 @@
    "biblioteca": "/tc/stc-2026-72.html"
   },
   {
-   "titular": "Los 93 requerimientos del PP al Gobierno en funciones antes del traspaso de poderes",
-   "enlace": "https://www.expansion.com/economia/2026/12/07/93-requerimientos-pp-gobierno-funciones-traspaso-poderes.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T20:20:22+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Trump asegura que retirará tropas de Europa, la OTAN, Ucrania y Asia si hay cierre de Gobierno",
-   "enlace": "https://www.expansion.com/economia/2026/12/07/trump-asegura-retirara-tropas-europa-otan-ucrania-asia-hay-cierre-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T18:59:41+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "China apunta a una política fiscal más flexible en 2027",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/07/china-apunta-politica-fiscal-flexible-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-07T13:46:40+00:00",
-   "categoria": "economicas"
+   "titular": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+   "enlace": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+   "fuente": "MIT Technology Review (EN)",
+   "fecha": "2026-12-07T18:28:21+00:00",
+   "categoria": "ia"
   },
   {
    "titular": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
    "enlace": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
    "fuente": "Xataka",
    "fecha": "2026-12-07T12:30:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "OpenAI’s chief scientist: “We must establish a stopping point”",
+   "enlace": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+   "fuente": "MIT Technology Review (EN)",
+   "fecha": "2026-12-07T11:21:08+00:00",
    "categoria": "ia"
   },
   {
@@ -664,125 +909,6 @@
    "enlace": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
    "fuente": "Xataka",
    "fecha": "2026-12-06T13:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
-   "enlace": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
-   "fuente": "Xataka",
-   "fecha": "2026-12-06T08:17:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Bill Gates advierte: rehacer el software de bancos y hospitales en la era de la IA llevará \"cinco años de trabajo\"",
-   "enlace": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
-   "fuente": "Xataka",
-   "fecha": "2026-12-05T11:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-12-02T13:56:37+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Ojo con GPT-6.2: ahora agota tus límites de ChatGPT hasta un 40 % más rápido",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-29T10:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Gemini Notebook (NotebookLM) lanza una función que ayuda a recordar información sin tanto esfuerzo",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-notebook-mejora-flashcards-imagenes-recordatorios/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-26T17:48:32+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Lo nuevo de Claude convierte tus Artefactos en apps que puedes instalar en tu PC o Mac",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/claude-ahora-puede-convertir-tus-artefactos-en-apps-de-escritorio/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-25T13:36:17+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "OpenAI eliminará la versión más popular de ChatGPT y los usuarios ya protestan por su reemplazo",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/open-ai-retira-gpt-5-6-diciembre-gpt-6-2-sol/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-24T23:26:39+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Google teme que los agentes de IA se descontrolen y planea restringirlos en Chrome",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/google-limitara-agentes-ia-chrome-permisos-seguridad/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-24T00:04:24+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Google lanza Gemini 4 Neon: más rápido, más barato y demoledor escribiendo código",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-4-neon-ia-rapida-eficiente-google/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-19T00:24:09+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Este nuevo Linux con inteligencia artificial nace de una de las figuras más conocidas de Android",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/kora-os-linux-ia-creador-cyanogen/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-15T09:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Gemini ya puede conectarse con Google Wallet para acceder a tus finanzas",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-google-wallet-integracion-finanzas-gastos/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-13T21:21:28+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Google lanza Gemini 4 Hydrogen y lo integra con su buscador para dar respuestas más completas e inteligentes",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/google-lanza-gemini-4-hydrogen-y-lo-integra-con-su-buscador-web/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-12T20:50:51+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Sam Altman (OpenAI) quiere que Samsung le ayude a crear el sucesor del smartphone",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/sam-altman-openai-quiere-que-samsung-le-ayude-a-crear-el-sucesor-del-smartphone/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-11T21:49:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Dile adiós a reservar vuelos con una IA: esta aerolínea comienza a bloquear las compras hechas por agentes",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/united-airlines-bloquea-la-compra-de-boletos-con-agentes-de-ia/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-11T20:34:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Microsoft quiere usar la potencia que tu ordenador desperdicia todos los días (y te pagará por ello)",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/microsoft-patente-gpu-gamers-entrenamiento-ia/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-11T18:19:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Anthropic crea su propio Office con Claude y quiere cambiar tu forma de trabajar",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/anthropic-claude-office-ia-herramientas-productividad/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-10T19:23:16+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Meta lanza Muse Ember: una IA ultrabarata para programar y automatizar tareas con agentes",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/muse-ember-ia-programar-meta/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-11-09T20:18:33+00:00",
    "categoria": "ia"
   }
  ]
