@@ -1,9 +1,600 @@
 {
- "actualizado": "2026-12-15T01:36:33+00:00",
+ "actualizado": "2026-12-16T02:18:19+00:00",
  "fuentes_caidas": [],
  "noticias": [
   {
-   "titular": "José María Alonso continuará al frente de CIIAM para consolidar a la institución como actor clave en el arbitraje internacional |",
+   "titular": "El ICAM pide que la UE firme el Convenio para la Protección de la Abogacía sin dejar fuera a los abogados de empresa | CONVENIOS",
+   "enlace": "https://noticias.juridicas.com/actualidad/noticias/21442--el-icam-pide-que-la-ue-firme-el-convenio-para-la-proteccion-de-la-abogacia-sin-dejar-fuera-a-los-abogados-de-empresa-/",
+   "fuente": "Noticias Jurídicas",
+   "fecha": "2026-12-16T02:18:19+00:00",
+   "categoria": "juridicas",
+   "sin_fecha": true
+  },
+  {
+   "titular": "El Congreso de Derecho de la Discapacidad llama a consolidar los avances jurídicos y proyectar su agenda a 20 años | CONGRESO",
+   "enlace": "https://noticias.juridicas.com/actualidad/noticias/21441-el-congreso-de-derecho-de-la-discapacidad-llama-a-consolidar-los-avances-juridicos-y-proyectar-su-agenda-a-20-anos/",
+   "fuente": "Noticias Jurídicas",
+   "fecha": "2026-12-16T02:18:18+00:00",
+   "categoria": "juridicas",
+   "sin_fecha": true
+  },
+  {
+   "titular": "Defender sin renunciar a la independencia: el abogado ante el tribunal | GUIA",
+   "enlace": "https://noticias.juridicas.com/actualidad/el-sector-legal/21440-defender-sin-renunciar-a-la-independencia:-el-abogado-ante-el-tribunal/",
+   "fuente": "Noticias Jurídicas",
+   "fecha": "2026-12-16T02:18:17+00:00",
+   "categoria": "juridicas",
+   "sin_fecha": true
+  },
+  {
+   "titular": "Sky blue is the future of LG’s RGB LED TVs",
+   "enlace": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-16T01:07:16+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Garamendi denuncia un “desfase” inversor de 20.000 millones en la red ferroviaria",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/garamendi-denuncia-desfase-inversor-20-000-millones-red-ferroviaria.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T01:03:26+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Trump: “No aposté por el caballo equivocado con Huang. No quería otro Lehman Brothers”",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/trump-aposte-caballo-equivocado-huang-queria-lehman-brothers.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-16T00:29:50+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+   "enlace": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T23:48:41+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation",
+   "enlace": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T23:35:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Sánchez estudia renovar las ayudas por la guerra de Irán en su último Consejo de Ministros el lunes",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/sanchez-estudia-renovar-ayudas-guerra-iran-ultimo-consejo-ministros-lunes.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T23:34:03+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Gemini’s computer use is now free on Mac",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T23:20:39+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Dentro del G20: Trump blinda más de 100 kilómetros de Florida para una cumbre con la que hace caja",
+   "enlace": "https://www.expansion.com/economia/2026/12/16/g20-trump-blinda-100-kilometros-florida-cumbre-caja.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T23:14:26+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "The New York Times reaches AI licensing deal with Google",
+   "enlace": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T22:54:44+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+   "enlace": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T22:01:59+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La nueva IA de Google no solo crea canciones: también las corrige y remezcla",
+   "enlace": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+   "fuente": "Hipertextual",
+   "fecha": "2026-12-15T21:48:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Nvidia is latest to challenge Jev with its first open weight decision model",
+   "enlace": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T21:34:10+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
+   "enlace": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T21:02:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "A new kind of cyberattack is targeting coding agents",
+   "enlace": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T20:49:47+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "AI is getting smarter — and better at hiding what it’s up to",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056752/metr-ai-conceal-tasks-research",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T20:43:30+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La CNMC lanza su comparador de tarifas eléctricas para móviles: así puedes saber si estás pagando de más por la luz y el gas",
+   "enlace": "https://www.xataka.com/energia/cnmc-lanza-su-comparador-tarifas-electricas-para-moviles-asi-puedes-saber-estas-pagando-luz-gas",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T20:32:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Muse, el agente de IA de Meta, ya tiene app para Windows",
+   "enlace": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
+   "fuente": "Hipertextual",
+   "fecha": "2026-12-15T20:31:59+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "El G20 pacta responder a los riesgos laborales y de ciberseguridad de la IA",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/g20-pacta-responder-riesgos-laborales-ciberseguridad-ia.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T20:30:17+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Will a cuter robot get physical AI into homes faster?",
+   "enlace": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T20:28:45+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Muse AI now has a Windows app",
+   "enlace": "https://www.theverge.com/games/1056824/meta-muse-windows-app",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T20:23:29+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "I tried Apple’s new indoor security camera",
+   "enlace": "https://www.theverge.com/tech/1056241/apple-home-collection-lg-indoor-camera-hands-on",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T20:19:57+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "El Ayuntamiento de Sevilla la lía y filtra los datos de usuarios de la empresa de aguas en un correo masivo",
+   "enlace": "https://www.xataka.com/magnet/ayuntamiento-sevilla-lia-filtra-datos-usuarios-empresa-aguas-correo-masivo",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T20:01:53+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "AI agents are running into a busywork problem",
+   "enlace": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T19:48:51+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "BBVA Research prevé que el déficit de vivienda escale a 934.000 unidades en 2028",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/bbva-research-preve-deficit-vivienda-escale-934-000-unidades-2028.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T19:24:57+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Bluesky gets an edit button",
+   "enlace": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T19:15:36+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La fiebre de la IA ha creado un nuevo negocio para el crimen organizado",
+   "enlace": "https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/",
+   "fuente": "Hipertextual",
+   "fecha": "2026-12-15T19:10:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Of course the Avengers sat down with Kai Cenat",
+   "enlace": "https://www.theverge.com/entertainment/1056025/avenders-doomsday-kai-cenat-content-creators-streamers",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T18:58:51+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Mejores tarjetas SD y microSD para móvil 2026: Cuál comprar y 6 modelos recomendados para tu smartphone",
+   "enlace": "https://www.xataka.com/seleccion/mejores-tarjetas-sd-para-movil",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T18:45:57+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Europa lleva poniendo pájaros y otros animales en sus monedas desde que el tiempo es tiempo",
+   "enlace": "https://www.xataka.com/magnet/europa-ha-apostado-pajaros-para-decorar-sus-nuevos-billetes-realidad-llevamos-varios-milenios-haciendolo",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T18:31:56+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Google’s Lyria 4 lays out a song’s structure before generating it",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056741/google-lyria-4-ai-music",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T18:17:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Mi banco acaba de confirmar que mi tarjeta es una de las afectadas en el ciberataque a Redsys. Esto es lo que me han contado",
+   "enlace": "https://www.xataka.com/seguridad/mi-banco-acaba-confirmar-que-mi-tarjeta-afectadas-ciberataque-a-redsys-esto-que-me-han-contado",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T18:04:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La nueva función de Claude convierte la IA en widgets para tu móvil",
+   "enlace": "https://hipertextual.com/inteligencia-artificial/claude-crea-widgets-iphone-android-ia/",
+   "fuente": "Hipertextual",
+   "fecha": "2026-12-15T18:01:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Hasta Apple se ha subido a la ola de la longevidad: iOS 27.3 ya te calcula una \"edad biológica\"",
+   "enlace": "https://www.xataka.com/medicina-y-salud/apple-se-ha-subido-a-ola-longevidad-ios-27-3-te-calcula-edad-biologica",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T17:31:57+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Proton VPN recurre a la justicia los bloqueos de LaLiga y el juez le responde que los acate aunque \"puedan contener errores\"",
+   "enlace": "https://www.xataka.com/legislacion-y-derechos/proton-vpn-recurre-a-justicia-bloqueos-laliga-juez-le-responde-que-acate-puedan-contener-errores",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T17:22:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La \"borrasca más potente\" llega a España este fin de semana: frío polar, lluvias intensas y hasta 30 cm de nieve en la montaña",
+   "enlace": "https://www.xataka.com/ecologia-y-naturaleza/borrasca-potente-llega-a-espana-este-fin-semana-frio-polar-lluvias-intensas-30-cm-nieve-montana",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T17:13:32+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Bruselas plantea una tasa individual de basura por peso y volumen de residuos",
+   "enlace": "https://www.expansion.com/fiscal/2026/12/15/bruselas-plantea-tasa-individual-basura-peso-volumen-residuos.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T17:10:22+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "China sigue defraudando incluso a los pesimistas",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/china-sigue-defraudando-pesimistas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T17:09:33+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "El Ibex 35 cae un 0,74% y pierde los 19.000 puntos, lastrado por la banca, con el crudo en 82 dólares",
+   "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cae-074-pierde-19000-puntos-lastrado-banca-crudo-82-dolares-20261215180933.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T17:09:33+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "La última actualización de iOS viene con una sorpresa: desbloqueo facial con la cámara, para el iPhone Duo",
+   "enlace": "https://www.xataka.com/moviles/ios-27-3-trae-face-id-descafeinado-al-iphone-duo-comodo-para-desbloquear-inutil-para-pagar",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T17:00:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Wikimedia says its hardware costs have ‘tripled,’ and AI bot traffic isn’t helping",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-15T16:46:04+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Los mejores chollos en Amazon hoy, 15 de diciembre",
+   "enlace": "https://www.xataka.com/seleccion/mejores-chollos-amazon-hoy-15-diciembre",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T16:45:58+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Cuánto pagarán los autónomos en 2027: así quedan las cotizaciones tras la aprobación de la subida de pensiones",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-cuanto-pagaran-autonomos-2027-asi-quedan-cotizaciones-aprobacion-subida-pensiones-20261215174042.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T16:40:42+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Santander rebaja en 356 personas, un 15%, su ERE tecnológico hasta los 1.952 afectados y presenta condiciones",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-rebaja-356-personas-15-ere-tecnologico-1952-afectados-presenta-condiciones-20261215173721.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T16:37:21+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "En contra de que los nuevos billetes del euro sean pájaros",
+   "enlace": "https://www.xataka.com/opinion/que-nuevos-billetes-euro-sean-pajaros",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T16:15:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "A favor de que los nuevos billetes del euro sean pájaros",
+   "enlace": "https://www.xataka.com/opinion/a-favor-que-nuevos-billetes-euro-sean-pajaros",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T16:15:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Cuerpo presenta alegaciones a la última amenaza arancelaria de Trump y confía en sortearla",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/cuerpo-presenta-alegaciones-ultima-amenaza-arancelaria-trump-confia-sortearla.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T16:09:34+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Santander recalca que ganará 15.000 millones este año y 20.000 millones en 2028",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-santander-recalca-ganara-15000-millones-ano-20000-millones-2028-20261215165847.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T15:58:47+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "El 32 % de las webs de la Administración española ya están protegidas frente a futuros ordenadores cuánticos",
+   "enlace": "https://www.europapress.es/portaltic/ciberseguridad/noticia-32-webs-administracion-espanola-ya-estan-protegidas-frente-futuros-ordenadores-cuanticos-20261215164502.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T15:45:02+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Ahora sí que sí: SpaceX ha anunciado la fecha del vuelo 16 de Starship (y será pronto)",
+   "enlace": "https://www.xataka.com/espacio/spacex-ha-anunciado-fecha-vuelo-16-starship-sera-pronto",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:35:42+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Cada diciembre compramos la misma cantidad que el resto de meses, pero pagamos un 18,9% más: así es funciona el sobrecoste de la cesta de la compra",
+   "enlace": "https://www.xataka.com/ecologia-y-naturaleza/cada-diciembre-compramos-cantidad-que-resto-meses-pagamos-18-9-asi-funciona-sobrecoste-cesta-compra",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:31:57+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Reino Unido ha tardado casi mil años en querer prohibir el arma que mató a uno de sus reyes más emblemáticos: la ballesta",
+   "enlace": "https://www.xataka.com/magnet/reino-unido-ha-tardado-casi-mil-anos-querer-prohibir-arma-que-mato-a-uno-sus-reyes-emblematicos-ballesta",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:22:03+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Transportes estudia llevar el AVE Madrid-Barcelona a Teruel. Es una promesa de 2005",
+   "enlace": "https://www.xataka.com/movilidad/transportes-estudia-llevar-ave-madrid-barcelona-a-teruel-promesa-2005",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:21:43+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Action vende el pack barato de tres enchufes con mando a distancia para encender las luces sin levantarte",
+   "enlace": "https://www.xataka.com/seleccion/action-vende-pack-barato-tres-enchufes-mando-a-distancia-para-encender-luces-levantarte",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:15:58+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Nvidia reportedly pauses AI chip shipments to China",
+   "enlace": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T15:11:14+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Cómo puede Eisenkot pasar página a la era Netanyahu en Israel",
+   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/15/eisenkot-pasar-pagina-netanyahu-israel.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T15:10:40+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Juan Garat, almirante de la Armada española: “El 15 o el 20% de la dotación, a la hora de salir a las operaciones, decide que no va porque prefiere quedarse con la familia”",
+   "enlace": "https://www.xataka.com/magnet/juan-garat-almirante-armada-espanola-15-20-dotacion-a-hora-salir-a-operaciones-decide-que-no-va-porque-prefiere-quedarse-familia",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:06:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "OPPO Watch 5, análisis: cuando ser un reloj correcto empieza a jugar en tu contra",
+   "enlace": "https://www.xataka.com/analisis/oppo-watch-5-analisis-caracteristicas-precio-especificaciones",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T15:01:58+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU",
+   "enlace": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T14:45:54+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Los smartphones con memoria RAM reacondicionada se duplicarán en 2027, hasta alcanzar los 50 millones de unidades",
+   "enlace": "https://www.europapress.es/portaltic/gadgets/noticia-smartphones-memoria-ram-reacondicionada-duplicaran-2027-alcanzar-50-millones-unidades-20261215151750.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T14:17:50+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La banca bloquea tarjetas tras el incidente de Redsys, con todas ellas \"hipervigiladas\"",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banca-comienza-bloquear-tarjetas-incidente-redsys-asegura-todas-estan-hipervigiladas-20261215150324.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T14:03:24+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+   "enlace": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T14:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "El Gobierno congela las cuotas de autónomos para 2027: pospone la subida por segundo año",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/gobierno-congela-cuotas-autonomos-2027-pospone-subida-segundo-ano.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T13:15:02+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Parece magia, pero es ChatGPT: Skydive deja controlar el ordenador con la voz. Así lo he probado en España",
+   "enlace": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T13:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "enlace": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T12:41:58+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "La Eurocámara da su visto bueno a la elección de De Cos como relevo de Lagarde al frente del BCE",
+   "enlace": "https://www.europapress.es/economia/noticia-eurocamara-da-visto-bueno-eleccion-cos-relevo-lagarde-frente-bce-20261215134023.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:40:23+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Claude now lets you create widgets on iOS and Android",
+   "enlace": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T12:24:20+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Google lanza Gemini Agent para competir con Muse: un asistente gratuito que gestiona tu correo, tu agenda y tus compras",
+   "enlace": "https://www.xataka.com/robotica-e-ia/google-lanza-gemini-agent-para-competir-muse-asistente-gratuito-que-gestiona-tu-correo-tu-agenda-tus-compras",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T12:13:45+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Skydive de OpenAI es la demo de IA más impresionante del año. También es una de las más caras de usar",
+   "enlace": "https://www.xataka.com/robotica-e-ia/skydive-openai-demo-ia-impresionante-ano-tambien-caras-usar",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T12:09:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Ciberataque a Redsys: cómo saber si tu tarjeta está afectada, qué compras están en riesgo y qué debes hacer",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-ciberataque-redsys-saber-si-tarjeta-afectada-compras-estan-riesgo-debes-hacer-20261215130616.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T12:06:16+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Neuralwatt says it can double inference capacity without new power plants — here’s how",
+   "enlace": "https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-15T12:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "El Gobierno aprueba subir un 3,5% las pensiones contributivas para 2027 y hasta un 14,2% las mínimas",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprueba-subir-35-pensiones-contributivas-2027-eleva-142-minimas-20261215122211.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T11:22:11+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Choque Trump-Xi en el G20 por los aranceles",
+   "enlace": "https://www.expansion.com/opinion/2026/12/15/choque-trump-xi-g20-aranceles.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T11:14:24+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Margen para mejorar la eficiencia del gasto",
+   "enlace": "https://www.expansion.com/opinion/2026/12/15/margen-mejorar-eficiencia-gasto.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T11:05:11+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "El Mac sigue siendo de Apple. Quien decide qué haces con él, cada vez menos",
+   "enlace": "https://www.xataka.com/robotica-e-ia/mac-sigue-siendo-apple-quien-decide-que-haces-cada-vez",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T10:45:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "El robo de datos de tarjeta introducidos a mano plantea un hackeo en tránsito a la plataforma de Redsys",
+   "enlace": "https://www.europapress.es/portaltic/ciberseguridad/noticia-robo-datos-tarjeta-introducidos-mano-plantea-hackeo-transito-plataforma-redsys-20261215113944.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T10:39:44+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Adif recuperará este jueves la línea de alta velocidad entre Madrid y Sevilla con un 60 % de las circulaciones",
+   "enlace": "https://www.europapress.es/andalucia/noticia-adif-restablecera-partir-jueves-17-diciembre-circulacion-linea-alta-velocidad-madrid-sevilla-20261215100106.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T09:01:06+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Si te ha aparecido un peluche en WhatsApp, es Muse: qué hace este asistente de Meta y cómo desconectarlo",
+   "enlace": "https://www.xataka.com/robotica-e-ia/que-ese-monigote-que-acaba-aparecer-tu-whatsapp-que-puedes-hacer-agente-ia-muse",
+   "fuente": "Xataka",
+   "fecha": "2026-12-15T09:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "AI taught robots to think. Now they need to learn to move.",
+   "enlace": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "fuente": "MIT Technology Review (EN)",
+   "fecha": "2026-12-15T08:24:23+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/ipc-modera-decima-esperado-noviembre-4-gasolinas.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T08:07:57+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Confirmada la subida de pensiones del 3,5% en 2027: los jubilados cobrarán 850 euros más",
+   "enlace": "https://www.expansion.com/economia/2026/12/15/confirmada-subida-pensiones-3-5-2027-jubilados-cobraran-850-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-15T08:01:10+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "El IPC se modera una décima más de lo esperado en noviembre, hasta el 4%, por las gasolinas",
+   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-ipc-modera-decima-mas-esperado-noviembre-gasolinas-20261215090042.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-15T08:00:42+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "José María Alonso continuará al frente de CIIAM para consolidar a la institución como actor clave en el arbitraje internacional | CIIAM",
    "enlace": "https://noticias.juridicas.com/actualidad/noticias/21439-jose-maria-alonso-continuara-al-frente-de-ciiam-para-consolidar-a-la-institucion-como-actor-clave-en-el-arbitraje-internacional/",
    "fuente": "Noticias Jurídicas",
    "fecha": "2026-12-15T01:36:33+00:00",
@@ -26,7 +617,7 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Oracle thumbs its nose at AI bears, says its ‘fully funded’ through 2030 for its AI build out",
+   "titular": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
    "enlace": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
    "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-15T00:46:47+00:00",
@@ -40,13 +631,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "State AGs sue to block federal rule governing sports betting on prediction markets",
-   "enlace": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-15T00:09:40+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "El encuentro Sánchez-Feijóo: ¿Es el final de los desencuentros?",
    "enlace": "https://www.expansion.com/opinion/2026/12/15/encuentro-sanchez-feijoo-final-desencuentros.html",
    "fuente": "Expansión",
@@ -54,11 +638,32 @@
    "categoria": "economicas"
   },
   {
-   "titular": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
-   "enlace": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T23:26:46+00:00",
-   "categoria": "tecnologicas"
+   "titular": "Circular 2/2026, de 3 de diciembre, del Banco de España, por la que se modifican diversas circulares en materia de remisión de información financiera y prudencial al Banco de España.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26256",
+   "fuente": "BOE",
+   "fecha": "2026-12-14T23:00:00+00:00",
+   "categoria": "juridicas"
+  },
+  {
+   "titular": "Orden TED/1358/2026, de 26 de noviembre, por la que se establecen, en el marco del Sistema Nacional de Obligaciones de Eficiencia Energética y para el año 2027, el objetivo de ahorro energético, la tasa de ahorro energético, el valor de la equivalencia financiera y la aportación mínima al Fondo Nacional de Eficiencia Energética.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26255",
+   "fuente": "BOE",
+   "fecha": "2026-12-14T23:00:00+00:00",
+   "categoria": "juridicas"
+  },
+  {
+   "titular": "Resolución de 14 de diciembre de 2026, de la Presidencia del Comisionado para el Mercado de Tabacos, por la que se publican los precios de venta al público de determinadas labores de tabaco en Expendedurías de Tabaco y Timbre del área de Ceuta y Melilla.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26254",
+   "fuente": "BOE",
+   "fecha": "2026-12-14T23:00:00+00:00",
+   "categoria": "juridicas"
+  },
+  {
+   "titular": "Real Decreto 1093/2026, de 10 de diciembre, por el que se regula la concesión directa de subvenciones destinadas a actuaciones de interés público relacionadas con diversos ámbitos del Ministerio de Defensa.",
+   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26253",
+   "fuente": "BOE",
+   "fecha": "2026-12-14T23:00:00+00:00",
+   "categoria": "juridicas"
   },
   {
    "titular": "Redsys detecta un ciberataque en 'Black Friday' que se salda con el robo de datos de 500.000 tarjetas",
@@ -68,39 +673,11 @@
    "categoria": "economicas"
   },
   {
-   "titular": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
-   "enlace": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
-   "fuente": "Ars Technica (EN)",
-   "fecha": "2026-12-14T21:38:06+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Redsys confirma un ciberataque con unas 500.000 tarjetas bancarias potencialmente afectadas en España",
-   "enlace": "https://www.xataka.com/seguridad/redsys-confirma-ciberataque-unas-500-000-tarjetas-bancarias-potencialmente-afectadas-espana",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T21:30:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Perplexity raises at $35B valuation with participation from Nvidia",
    "enlace": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
    "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-14T20:41:52+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "España está enseñando a sus plantas solares a hacer algo que hasta ahora hacían las centrales de gas: estabilizar la red",
-   "enlace": "https://www.xataka.com/energia/espana-quiere-que-sus-plantas-solares-ayuden-a-evitar-otro-apagon-paso-acabar-sobrecoste-electrico-casi-800-millones-euros",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T20:31:21+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "One label is about to change how you shop online",
-   "enlace": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T19:41:50+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
@@ -110,25 +687,11 @@
    "categoria": "ia"
   },
   {
-   "titular": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T19:34:24+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
    "enlace": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
    "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-14T19:32:28+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "Hay gente obsesionándose en redes con un cubo de plástico de 19 litros: \"Olvídate de la singularidad, tenemos cubo nuevo\"",
-   "enlace": "https://www.xataka.com/magnet/hay-gente-obsesionandose-redes-cubo-plastico-19-litros-olvidate-singularidad-tenemos-cubo-nuevo",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T19:31:18+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "José María López de Letona presidirá del Círculo de Empresarios hasta 2030",
@@ -145,13 +708,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "Stallone, sobre por qué 'Rocky' y 'El Padrino' no podrían hacerse hoy: \"Los jóvenes ahora tienen una cultura totalmente distinta\"",
-   "enlace": "https://www.xataka.com/cine-y-tv/stallone-que-rocky-padrino-no-podrian-hacerse-hoy-jovenes-ahora-tienen-cultura-totalmente-distinta",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T19:01:22+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
    "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
    "fuente": "Hipertextual",
@@ -159,46 +715,11 @@
    "categoria": "ia"
   },
   {
-   "titular": "La compañía española iLovePDF sufre una brecha de seguridad que ha podido comprometer datos personales de usuarios",
-   "enlace": "https://www.xataka.com/seguridad/compania-espanola-ilovepdf-sufre-brecha-seguridad-que-ha-podido-comprometer-datos-personales-usuarios",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T18:42:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Apple’s iOS 27.3 update expands Siri AI",
-   "enlace": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T18:32:19+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Este año triunfa en las cenas familiares con un jersey feo navideño: cinco ideas basadas en películas míticas, ideales para llevar en Navidad",
-   "enlace": "https://www.xataka.com/seleccion/este-ano-triunfa-cenas-familiares-jersey-feo-navideno-cinco-ideas-basadas-peliculas-miticas-ideales-para-llevar-navidad",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T18:31:27+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Apple is delaying Siri Recap and Live Rewind",
-   "enlace": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T18:24:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "The AI clone economy",
+   "titular": "We might be easier to clone than we think",
    "enlace": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
    "fuente": "MIT Technology Review (EN)",
    "fecha": "2026-12-14T18:07:49+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "Una hidrolimpiadora Kärcher por menos de 50 euros: este modelo compacto es un chollo hoy",
-   "enlace": "https://www.xataka.com/seleccion/hidrolimpiadora-karcher-50-euros-este-modelo-compacto-chollo-hoy",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T18:01:19+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "China se está quedando con el vídeo con IA. Y ni el enfado de Hollywood lo ha podido frenar",
@@ -222,13 +743,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
-   "enlace": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T17:37:01+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Sungrow hará una fotovoltaica en Lousame si lleva adelante su planta de almacenamiento",
    "enlace": "https://www.expansion.com/galicia/2026/12/14/sungrow-hara-fotovoltaica-lousame-lleva-adelante-planta-almacenamiento.html",
    "fuente": "Expansión",
@@ -236,39 +750,11 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Microsoft 365 vuelve a estar caído: el fallo con Azure se lleva por delante el servicio en Europa",
-   "enlace": "https://www.xataka.com/servicios/microsoft-365-vuelve-a-estar-caido-fallo-azure-se-lleva-delante-servicio-europa",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T17:33:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "La IA ha conseguido que cualquiera pueda crear videojuegos. Ahora nadie puede encontrarlos",
-   "enlace": "https://www.xataka.com/opinion/ia-ha-conseguido-que-pueda-crear-videojuegos-ahora-nadie-puede-encontrarlos",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T17:31:28+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Pulso comercial en el G20: Trump reivindica sus aranceles y Xi carga contra el “proteccionismo”",
    "enlace": "https://www.expansion.com/economia/2026/12/14/pulso-comercial-g20-trump-reivindica-aranceles-xi-carga-proteccionismo.html",
    "fuente": "Expansión",
    "fecha": "2026-12-14T17:30:07+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "La IA ha encontrado un nuevo problema en EEUU: necesitan tantos centros de datos que no quedarán obreros para construir casas",
-   "enlace": "https://www.xataka.com/empresas-y-economia/ia-ha-encontrado-nuevo-problema-eeuu-necesitan-centros-datos-que-no-quedaran-obreros-para-construir-casas",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T17:17:03+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Más de 5.000 personas compraron este Fire TV Stick que no necesita enchufe el mes pasado. Y ahora cuesta menos que en Black Friday",
-   "enlace": "https://www.xataka.com/seleccion/5-000-personas-compraron-este-fire-tv-stick-que-no-necesita-enchufe-mes-pasado-ahora-cuesta-que-black-friday",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T17:15:22+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "Xi Jinping defiende en el G20 que la forma correcta de abordar los desequilibrios no es imponer restricciones",
@@ -292,13 +778,6 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Se vende una aldea entera en Asturias por menos de 30.000 euros: más de dos hectáreas, 13 edificaciones y una cascada a pocos metros",
-   "enlace": "https://www.xataka.com/magnet/se-vende-aldea-entera-asturias-30-000-euros-dos-hectareas-13-edificaciones-cascada-a-pocos-metros",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T17:01:24+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
    "enlace": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
    "fuente": "TechCrunch (EN)",
@@ -320,101 +799,10 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Llevamos años temiendo que un parón de la AMOC congele Europa: según estos investigadores alemanes, el calor gana casi siempre",
-   "enlace": "https://www.xataka.com/ecologia-y-naturaleza/llevamos-anos-temiendo-que-paron-amoc-congele-europa-estos-investigadores-alemanes-calor-gana-casi-siempre",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T16:54:13+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Gemini AI is getting a Muse-like agentic makeover",
-   "enlace": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T16:49:08+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "La consola retro que arrasó en Kickstarter revive la acción de 'Time Crisis' y está de oferta durante unas pocas horas",
-   "enlace": "https://www.xataka.com/seleccion/consola-retro-que-arraso-kickstarter-revive-accion-time-crisis-esta-oferta-dia-iva-mediamarkt",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T16:15:23+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Durante décadas vimos el músculo como un simple motor mecánico. Hoy sabemos que es un órgano que \"dialoga\" con el cerebro",
-   "enlace": "https://www.xataka.com/medicina-y-salud/durante-decadas-vimos-musculo-como-simple-motor-mecanico-hoy-sabemos-que-organo-que-dialoga-cerebro",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T16:01:21+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "El Parlamento gallego aprueba los Presupuestos de 2027, los terceros de la legislatura",
-   "enlace": "https://www.expansion.com/galicia/2026/12/14/parlamento-gallego-aprueba-presupuestos-2027-terceros-legislatura.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T16:01:08+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "El BCE respalda el nombramiento de Pablo Hernández de Cos como presidente de la institución",
    "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-bce-respalda-nombramiento-pablo-hernandez-cos-presidente-institucion-20261214164758.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-14T15:47:58+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
-   "enlace": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T15:40:17+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Vade retro, Marvel y 'Dune': el regreso del cine y las series religiosas es el gran secreto oculto de la taquilla",
-   "enlace": "https://www.xataka.com/cine-y-tv/vade-retro-marvel-dune-regreso-cine-series-religiosas-gran-secreto-oculto-taquilla",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T15:31:23+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Encontramos la primera gran oferta para un portátil con Nvidia RTX Spark: está en el Día sin IVA de MediaMarkt",
-   "enlace": "https://www.xataka.com/seleccion/encontramos-primera-gran-oferta-para-portatil-nvidia-rtx-spark-esta-dia-iva-mediamarkt",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T15:15:22+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Stack Overflow’s boss insists it isn’t dying",
-   "enlace": "https://www.theverge.com/podcast/1049447/stack-overflow-ceo-prashanth-chandrasekar-ai-coding-agents-claude-code-codex",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-14T15:05:50+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Una filtración de datos ha golpeado a Ryanair y Wizz Air. Para los pasajeros, el verdadero problema acaba de empezar",
-   "enlace": "https://www.xataka.com/seguridad/filtracion-datos-ha-golpeado-a-ryanair-wizz-air-para-pasajeros-verdadero-problema-acaba-empezar",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T15:04:01+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Motorola Signature 27, análisis: el Android fino que no te obliga a elegir entre potencia y batería",
-   "enlace": "https://www.xataka.com/analisis/motorola-signature-27-analisis-caracteristicas-precio-especificaciones",
-   "fuente": "Xataka",
-   "fecha": "2026-12-14T15:00:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "David Lisnard, el defensor radical del libre mercado que se enfrenta a marine Le Pen en Francia",
-   "enlace": "https://www.expansion.com/economia/financial-times/2026/12/14/david-lisnard-defensor-radical-libre-mercado-enfrenta-marine-le-pen-francia.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T14:02:28+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "La Seguridad Social lo confirma: si tienes meses sin cotizar, los rellena con la base mínima al calcular tu pensión de jubilación",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/seguridad-social-confirma-tienes-meses-cotizar-rellena-base-minima-calcular-pension-jubilacion.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T13:07:34+00:00",
    "categoria": "economicas"
   },
   {
@@ -425,41 +813,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "La nueva pantalla de LG hará más humanos y cercanos a los robots humanoides",
-   "enlace": "https://www.europapress.es/portaltic/sector/noticia-nueva-pantalla-lg-hara-mas-humanos-cercanos-robots-humanoides-20261214132840.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T12:28:40+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Más de 3 millones de empleados públicos, expuestos a demoras en la subida salarial de 2027",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/3-millones-empleados-publicos-expuestos-demoras-subida-salarial-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T12:14:49+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Anthropic avisa de que el riesgo de que la IA se mejore a sí misma ya no es \"bajo\", pasa a \"incierto\"",
-   "enlace": "https://www.europapress.es/portaltic/sector/noticia-anthropic-avisa-riesgo-ia-mejore-si-misma-ya-no-pasa-incierto-20261214125208.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T11:52:08+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "El horizonte tributario del nuevo Gobierno",
-   "enlace": "https://www.expansion.com/opinion/2026/12/14/horizonte-tributario-nuevo-gobierno.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T11:28:05+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Garamendi (CEOE) pide que decaigan los \"decretos electorales\" aprobados por el Gobierno de Sánchez",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-garamendi-ceoe-pide-decaigan-decretos-electorales-aprobados-gobierno-sanchez-20261214122307.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T11:23:07+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "Dario Amodei, CEO de Anthropic, confirma que ninguno de sus modelos presenta un riesgo excesivo como para no lanzarlo al mercado",
    "enlace": "https://www.xataka.com/robotica-e-ia/dario-amodei-ceo-anthropic-confirma-que-ninguno-sus-modelos-presenta-riesgo-excesivo-como-para-no-lanzarlo-al-mercado",
    "fuente": "Xataka",
@@ -467,60 +820,11 @@
    "categoria": "ia"
   },
   {
-   "titular": "El Gobierno aprobará este martes la subida de las pensiones para 2027, coincidiendo con el dato definitivo del IPC",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-gobierno-aprobara-manana-subida-pensiones-2027-coincidiendo-dato-definitivo-ipc-20261214110254.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T10:02:54+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "Doctors are getting paid $500 an hour to create AI clones of themselves",
    "enlace": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
    "fuente": "MIT Technology Review (EN)",
    "fecha": "2026-12-14T10:00:00+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "El Gobierno en funciones aprueba mañana la subida de las pensiones para 2027",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/gobierno-funciones-aprueba-manana-subida-pensiones-2027.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T09:38:39+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "La paga extra de Navidad de los pensionistas: cuánto cobran y por qué llega en noviembre",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/paga-extra-navidad-pensionistas-cuanto-cobran-llega-noviembre.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T08:57:10+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Logista compra el negocio de transporte aéreo y marítimo de Sesé",
-   "enlace": "https://www.europapress.es/economia/noticia-logista-compra-negocio-transporte-aereo-maritimo-sese-20261214083554.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-14T07:35:54+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "La cesta de la compra de Navidad, en máximos: qué alimentos han subido más este año y cuáles dan un respiro",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/cesta-compra-navidad-maximos-alimentos-han-subido-ano-dan-respiro.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T07:10:35+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Trump acoge el G20 aspirando a impulsar la IA y la energía barata",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/trump-acoge-g20-aspirando-impulsar-ia-energia-barata.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-14T00:23:35+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "El semáforo de las medidas fiscales que traen PP y Vox: ¿cuáles llegarán al BOE?",
-   "enlace": "https://www.expansion.com/economia/2026/12/14/semaforo-medidas-fiscales-traen-pp-vox-llegaran-boe.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T23:18:56+00:00",
-   "categoria": "economicas"
   },
   {
    "titular": "Resolución de 27 de noviembre de 2026, de la Mutualidad General de Funcionarias y Funcionarios Civiles del Estado, O.A., por la que se habilita la expedición y tramitación por medios electrónicos de los partes médicos para las situaciones de incapacidad temporal, riesgo durante el embarazo y riesgo durante la lactancia natural mediante el sistema repositorio electrónico de partes médicos de MUFACE (eParteIT).",
@@ -537,20 +841,6 @@
    "categoria": "juridicas"
   },
   {
-   "titular": "Las víctimas y la dignidad",
-   "enlace": "https://www.expansion.com/opinion/2026/12/13/victimas-dignidad.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T22:51:07+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Muere el exalcalde de Barcelona y expresidente catalán Pasqual Maragall",
-   "enlace": "https://www.expansion.com/catalunya/2026/12/13/muere-exalcalde-barcelona-expresidente-catalan-pasqual-maragall.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T22:26:45+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "In 2027, Apple could launch smart glasses and so many iPhones",
    "enlace": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
    "fuente": "TechCrunch (EN)",
@@ -563,83 +853,6 @@
    "fuente": "TechCrunch (EN)",
    "fecha": "2026-12-13T19:33:17+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "There’s more to the AI viking slop that’s circulating the internet",
-   "enlace": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-13T16:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "There’s more to the AI Viking slop that’s circulating on the internet",
-   "enlace": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-on-the-internet/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-13T16:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-   "enlace": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-13T15:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Israel anuncia el regreso de su embajadora a España",
-   "enlace": "https://www.expansion.com/economia/politica/2026/12/13/israel-anuncia-regreso-embajadora-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T13:07:13+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Casi 5.000 empleos suprimidos con el nuevo ajuste en los presupuestos franceses",
-   "enlace": "https://www.expansion.com/economia/2026/12/13/5-000-empleos-suprimidos-nuevo-ajuste-presupuestos-franceses.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T12:04:35+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
-   "enlace": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
-   "fuente": "Xataka",
-   "fecha": "2026-12-13T12:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Banco de España propone cuatro indicadores para medir mejor la liquidez bancaria",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-propone-cuatro-indicadores-medir-mejor-liquidez-bancaria-20261213125955.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T11:59:55+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "El 67% de los empresarios apuesta por incentivar que se trabaje más allá de la edad legal de jubilación",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-67-empresarios-apuesta-incentivar-trabaje-mas-alla-edad-legal-jubilacion-20261213123451.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T11:34:51+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Banco de España alerta del riesgo de concentración en titulizaciones al caer a 29 los bancos emisores en 2025",
-   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-banco-espana-alerta-riesgo-concentracion-titulizaciones-caer-29-bancos-emisores-2025-20261213121148.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T11:11:48+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Los convenios firmados este año recogen una subida salarial media del 3,60%, por debajo del IPC",
-   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-convenios-firmados-ano-recogen-subida-salarial-media-360-debajo-ipc-20261213115849.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-13T10:58:49+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "La Seguridad Social lo confirma: los años trabajados en otro país de la Unión Europea cuentan para la pensión de jubilación en España",
-   "enlace": "https://www.expansion.com/economia/2026/12/13/seguridad-social-confirma-anos-trabajados-pais-union-europea-cuentan-pension-jubilacion-espana.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-13T08:04:35+00:00",
-   "categoria": "economicas"
   },
   {
    "titular": "La Audiencia de Pontevedra condena a cinco años de cárcel a un acusado de defraudar casi 1,4 millones a Hacienda | FRAUDE",
@@ -672,48 +885,6 @@
    "fecha": "2026-12-12T22:08:00+00:00",
    "categoria": "juridicas",
    "sin_fecha": true
-  },
-  {
-   "titular": "Google may have paused its work with data-labeling startup Mercor",
-   "enlace": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-12T20:50:56+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-   "enlace": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-12T18:00:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "OpenAI reportedly sees major revenue slowdown",
-   "enlace": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-12T17:27:55+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Menú de Navidad de Mercadona y El Corte Inglés 2026: platos preparados, precios y fechas para hacer los encargos",
-   "enlace": "https://www.europapress.es/economia/noticia-menu-navidad-mercadona-corte-ingles-2026-platos-preparados-precios-fechas-hacer-encargos-20261212105952.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-12T09:59:52+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Cuerpo viaja este domingo a Miami para representar al presidente del Gobierno en la Cumbre de Líderes del G20",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-cuerpo-viaja-domingo-miami-representar-presidente-gobierno-cumbre-lideres-g20-20261212105350.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-12T09:53:50+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
-   "enlace": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-12T00:11:21+00:00",
-   "categoria": "ia"
   },
   {
    "titular": "Ley 8/2026, de 16 de noviembre, de medidas urgentes en materia de atención a las personas en situación de dependencia en Castilla-La Mancha.",
@@ -763,62 +934,6 @@
    "fuente": "BOE",
    "fecha": "2026-12-11T23:00:00+00:00",
    "categoria": "juridicas"
-  },
-  {
-   "titular": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-   "enlace": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-11T20:57:05+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Why dim software factories are the way forward",
-   "enlace": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
-   "fuente": "MIT Technology Review (EN)",
-   "fecha": "2026-12-11T18:23:07+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Tu móvil podría estar cambiando tus recuerdos sin que te des cuenta",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/ia-cambiando-recuerdos-experiencias-fotos/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-12-11T18:01:24+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-   "enlace": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-11T16:10:27+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
-   "enlace": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-11T16:05:06+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Jensen Huang had another bad day in Congress",
-   "enlace": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-11T15:59:27+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Nvidia tiene un problema con el contrabando de chips en China. Huang tiene una solución radical: no venderlos",
-   "enlace": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
-   "fuente": "Xataka",
-   "fecha": "2026-12-11T14:30:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Dario Amodei, CEO de Anthropic, lanza un dardo indirecto a Jensen Huang y a Mark Zuckerberg: \"No creo que entiendan la naturaleza de estos sistemas\"",
-   "enlace": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
-   "fuente": "Xataka",
-   "fecha": "2026-12-11T11:59:24+00:00",
-   "categoria": "ia"
   },
   {
    "titular": "Jubilación por incapacidad permanente a una profesora que sufrió una agresión de un alumno | INCAPACIDAD",
@@ -893,13 +1008,6 @@
    "sin_fecha": true
   },
   {
-   "titular": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-   "enlace": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-11T07:41:20+00:00",
-   "categoria": "ia"
-  },
-  {
    "titular": "Resolución de 1 de diciembre de 2026, de la Secretaría General de Universidades, por la que se publica el Acuerdo del Consejo de Ministros de 24 de noviembre de 2026, por el que se establecen las condiciones a las que deberán adecuarse los planes de estudios conducentes a la obtención de títulos que habiliten para el ejercicio de la profesión regulada de Veterinaria.",
    "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26022",
    "fuente": "BOE",
@@ -928,20 +1036,6 @@
    "categoria": "juridicas"
   },
   {
-   "titular": "Una gran empresa de software ha dejado de admitir nuevos alumnos de programación: ahora quiere enseñar a diseñar chips",
-   "enlace": "https://www.xataka.com/empresas-y-economia/gran-empresa-software-ha-dejado-admitir-nuevos-alumnos-programacion-ahora-quiere-ensenar-a-disenar-chips",
-   "fuente": "Xataka",
-   "fecha": "2026-12-10T20:01:23+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
-   "enlace": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
-   "fuente": "Hipertextual",
-   "fecha": "2026-12-10T18:10:45+00:00",
-   "categoria": "ia"
-  },
-  {
    "titular": "El Supremo condena a prisión a un hombre que publicó un artículo que atribuía al colectivo LGTBI el origen de la ‘viruela del mono’ | LGTBI",
    "enlace": "https://noticias.juridicas.com/actualidad/jurisprudencia/21424-el-supremo-condena-a-prision-a-un-hombre-que-publico-un-articulo-que-atribuia-al-colectivo-lgtbi-el-origen-de-la-lsquo;viruela-del-monorsquo;/",
    "fuente": "Noticias Jurídicas",
@@ -956,68 +1050,6 @@
    "fecha": "2026-12-09T00:50:57+00:00",
    "categoria": "juridicas",
    "sin_fecha": true
-  },
-  {
-   "titular": "El TJUE extiende a los autónomos la protección frente a las llamadas comerciales no solicitadas | SENTENCIA",
-   "enlace": "https://noticias.juridicas.com/actualidad/jurisprudencia/21422-el-tjue-extiende-a-los-autonomos-la-proteccion-frente-a-las-llamadas-comerciales-no-solicitadas/",
-   "fuente": "Noticias Jurídicas",
-   "fecha": "2026-12-09T00:50:56+00:00",
-   "categoria": "juridicas",
-   "sin_fecha": true
-  },
-  {
-   "titular": "El pañuelo de papel que cambió nuestros hábitos | MARCAS",
-   "enlace": "https://noticias.juridicas.com/conocimiento/tribunas/21421-el-panuelo-de-papel-que-cambio-nuestros-habitos/",
-   "fuente": "Noticias Jurídicas",
-   "fecha": "2026-12-09T00:50:55+00:00",
-   "categoria": "juridicas",
-   "sin_fecha": true
-  },
-  {
-   "titular": "El Supremo fija cuándo comienza el plazo de prescripción para ejecutar una orden de demolición recurrida en reposición | DEMOLICIÓN",
-   "enlace": "https://noticias.juridicas.com/actualidad/jurisprudencia/21420-el-supremo-fija-cuando-comienza-el-plazo-de-prescripcion-para-ejecutar-una-orden-de-demolicion-recurrida-en-reposicion/",
-   "fuente": "Noticias Jurídicas",
-   "fecha": "2026-12-09T00:50:54+00:00",
-   "categoria": "juridicas",
-   "sin_fecha": true
-  },
-  {
-   "titular": "Ley Foral 17/2026, de 5 de noviembre, de concesión de un suplemento de crédito por importe de 346.333,00 euros y de un crédito extraordinario por importe total de 5.271.250,00 euros en varios departamentos del Gobierno de Navarra en el Presupuesto de 2026.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25834",
-   "fuente": "BOE",
-   "fecha": "2026-12-08T23:00:00+00:00",
-   "categoria": "juridicas"
-  },
-  {
-   "titular": "Enmiendas de 2024 a las prescripciones sobre el mantenimiento, examen minucioso, prueba de funcionamiento, revisión y reparación de los botes salvavidas y los botes de rescate, dispositivos de puesta a flote y aparejos de suelta (Resolución MSC.402(96)), adoptadas mediante la Resolución MSC.559(108).",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25833",
-   "fuente": "BOE",
-   "fecha": "2026-12-08T23:00:00+00:00",
-   "categoria": "juridicas"
-  },
-  {
-   "titular": "Pleno. Sentencia 74/2026, de 3 de noviembre de 2026. Recurso de amparo 1894-2025. Promovido por la Unión Sindical Obrera respecto de la sentencia de la Sección Cuarta de la Sala de lo Contencioso-Administrativo del Tribunal Supremo que confirmó en casación la legalidad de la resolución de la Secretaría de Estado de Transportes, Movilidad y Agenda Urbana en la que se fijaron los servicios mínimos esenciales de prestación obligatoria en el marco de una huelga del personal de servicios de asistencia en tierra de dos compañías aéreas. Vulneración del derecho de huelga: resolución administrativa carente de la concreción necesaria de los criterios aplicables para la determinación del personal encargado de cubrir los servicios mínimos (STC 62/2026). Voto particular.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25832",
-   "fuente": "BOE",
-   "fecha": "2026-12-07T23:00:00+00:00",
-   "categoria": "juridicas",
-   "biblioteca": "/tc/stc-2026-62.html"
-  },
-  {
-   "titular": "Pleno. Sentencia 73/2026, de 3 de noviembre de 2026. Recurso de amparo 8514-2024. Promovido por don Oriol Junqueras Vies y don Raül Romeva Rueda en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, de defensa y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25831",
-   "fuente": "BOE",
-   "fecha": "2026-12-07T23:00:00+00:00",
-   "categoria": "juridicas",
-   "biblioteca": "/tc/stc-2026-73.html"
-  },
-  {
-   "titular": "Pleno. Sentencia 72/2026, de 3 de noviembre de 2026. Recurso de amparo 7762-2024. Promovido por don Jordi Turull i Negre en relación con los autos dictados por la Sala de lo Penal del Tribunal Supremo denegando el archivo definitivo de la ejecutoria de la sentencia dictada en causa especial. Alegada vulneración de los derechos a la participación y representación políticas, a la tutela judicial efectiva, a un proceso con todas las garantías y a la legalidad penal: extinción del recurso de amparo por pérdida sobrevenida de su objeto.",
-   "enlace": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25830",
-   "fuente": "BOE",
-   "fecha": "2026-12-07T23:00:00+00:00",
-   "categoria": "juridicas",
-   "biblioteca": "/tc/stc-2026-72.html"
   }
  ]
 }
