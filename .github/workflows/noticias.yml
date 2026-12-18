@@ -1,5 +1,5 @@
 # Tarea diaria: recoge los titulares (noticias.py) y guarda noticias.json en este repositorio.
-# La web https://freeiurisesp-3fec0.web.app/noticias/ lee ese JSON directamente de aquí.
+# La web https://freeiuris4all.com/noticias/ lee ese JSON directamente de aquí.
 name: Noticias
 
 on:
