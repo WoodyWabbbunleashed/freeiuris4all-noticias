@@ -1,7 +1,7 @@
 # FreeIuris4All · Noticias
 
 Titulares diarios de prensa jurídica, económica, tecnológica y de inteligencia artificial para
-https://freeiurisesp-3fec0.web.app/noticias/
+https://freeiuris4all.com/noticias/
 
 - `noticias.py` lee los RSS públicos de los medios (una petición por medio y día) y guarda en `noticias.json`
   solo **titular, enlace al original, medio, fecha y apartado**. Nunca el texto ni las imágenes de las noticias:
