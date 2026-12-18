@@ -24,7 +24,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 SALIDA = Path(r"C:\Users\danie\FreeIuris4All-datos\noticias.json")
-UA = "FreeIuris4All-noticias/1.0 (+https://freeiurisesp-3fec0.web.app)"
+UA = "FreeIuris4All-noticias/1.0 (+https://freeiuris4all.com)"
 PAUSA = 1.5            # segundos entre peticiones (Noticias Jurídicas pide Crawl-delay 20: solo se le hace UNA por pasada)
 MAX_POR_CATEGORIA = 40
 MAX_BYTES = 5_000_000  # tope de lo que se lee de cada RSS
