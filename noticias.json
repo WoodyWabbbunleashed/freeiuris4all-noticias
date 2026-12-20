@@ -1,7 +1,247 @@
 {
- "actualizado": "2026-12-19T12:00:41+00:00",
- "fuentes_caidas": [],
+ "actualizado": "2026-12-20T12:11:06+00:00",
+ "fuentes_caidas": [
+  "Noticias Jurídicas"
+ ],
  "noticias": [
+  {
+   "titular": "Madrid y Barcelona son imanes para extranjeros, pero tienen un problema: sus residentes se están fugando a otras ciudades",
+   "enlace": "https://www.xataka.com/magnet/madrid-barcelona-imanes-para-extranjeros-tienen-problema-sus-residentes-se-estan-fugando-a-otras-ciudades",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T12:01:14+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Técnicas Reunidas vuelve al Ibex 35 siete años después para sustituir a Acciona Energía",
+   "enlace": "https://www.europapress.es/economia/finanzas-00340/noticia-tecnicas-reunidas-vuelve-ibex-35-siete-anos-despues-sustituir-acciona-energia-20261220130002.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-20T12:00:02+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Dime qué tienes contratado en Movistar y te diré cuánto te subirá en enero",
+   "enlace": "https://www.xataka.com/telecomunicaciones/dime-que-tienes-contratado-movistar-te-dire-cuanto-te-subira-enero",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T11:01:13+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "El primer gran temporal en el hub de coches chinos del Puerto de Gijón deja un incendio y 320 vehículos dañados",
+   "enlace": "https://www.xataka.com/movilidad/primer-gran-temporal-hub-coches-chinos-gijon-deja-incendio-320-vehiculos-danados",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T10:44:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+   "enlace": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T10:31:12+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+   "enlace": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T10:01:10+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Bruegel advierte de que la electrificación de la UE sigue estancada en el 23% y pide reformar impuestos y red",
+   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-bruegel-advierte-electrificacion-ue-sigue-estancada-23-pide-reformar-impuestos-red-20261220110049.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-20T10:00:49+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Cuánto cuesta calentar una habitación con una estufa en Europa, en un mapa",
+   "enlace": "https://www.xataka.com/energia/cuanto-cuesta-calentar-habitacion-estufa-europa-mapa",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T09:01:09+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
+   "enlace": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/",
+   "fuente": "Hipertextual",
+   "fecha": "2026-12-20T09:00:00+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "La nueva fórmula para calcular la pensión de jubilación permitirá descartar los dos peores años de cotización",
+   "enlace": "https://www.expansion.com/economia/2026/12/20/nueva-formula-calcular-pension-jubilacion-permitira-descartar-dos-peores-anos-cotizacion.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T07:16:38+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Víctor Arpa, abogado laboralista, sobre cuánto se cobra por un accidente laboral en 2026: \"Cada operación se valora entre 500 y 2.000 euros\"",
+   "enlace": "https://www.expansion.com/expansion-empleo/2026/12/20/victor-arpa-abogado-laboralista-sobre-cuanto-cobra-accidente-laboral-2026-operacion-valora-500-2-000-euros.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-20T07:09:25+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+   "enlace": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T07:02:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Canarias busca electricidad a 3.000 metros bajo tierra: Tenerife ya ha encontrado fluidos a 150 grados",
+   "enlace": "https://www.xataka.com/energia/canarias-busca-electricidad-a-3-000-metros-tierra-tenerife-ha-encontrado-fluidos-a-150-grados",
+   "fuente": "Xataka",
+   "fecha": "2026-12-20T07:01:10+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "The year AI got better, and the backlash got worse",
+   "enlace": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-20T00:06:08+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "enlace": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-19T20:43:28+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+   "enlace": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-19T20:05:57+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Encuentran una papeleta de lotería de 1960 dentro de una Virgen y ahora todo un pueblo valenciano busca el mismo número para Navidad",
+   "enlace": "https://www.xataka.com/magnet/encuentran-papeleta-loteria-1960-dentro-virgen-ahora-todo-pueblo-valenciano-busca-numero-para-navidad",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T20:01:10+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Decimos odiar los villancicos, pero Mariah Carey supera los 100 millones de oyentes cada diciembre: la ciencia explica esta contradicción",
+   "enlace": "https://www.xataka.com/medicina-y-salud/decimos-que-odiamos-villancicos-ciencia-explica-que-seguimos-dandole-al-play-cada-diciembre",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T19:01:08+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Our favorite Installer things of 2026",
+   "enlace": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-19T18:42:05+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Es uno de los videojuegos más importantes de todos los tiempos, y es imposible de jugar hoy por culpa de un laberinto de licencias",
+   "enlace": "https://www.xataka.com/videojuegos/uno-videojuegos-importantes-todos-tiempos-imposible-jugar-hoy-culpa-laberinto-licencias",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T18:31:09+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Hace 4.500 años se selló la tumba del faraón Sahura. En 1837 un explorador entró en la sala equivocada",
+   "enlace": "https://www.xataka.com/magnet/hace-4-500-anos-se-sello-tumba-faraon-sahura-1837-explorador-entro-sala-equivocada",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T18:01:14+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Red.es sufre un ciberataque aunque asegura que no se ha detectado filtración de datos personales",
+   "enlace": "https://www.europapress.es/economia/noticia-redes-sufre-ciberataque-asegura-no-detectado-filtracion-datos-personales-20261219185739.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-19T17:57:39+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "\"No vamos a vivir aquí, hemos comprado para alquilar\": nuevos barrios en el sureste de Madrid, mismos problemas",
+   "enlace": "https://www.xataka.com/magnet/no-vamos-a-vivir-aqui-hemos-comprado-para-alquilar-nuevos-barrios-sureste-madrid-mismos-problemas",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T17:31:09+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Yo no odio la Navidad pero Vigo me ha obligado a hacerlo",
+   "enlace": "https://www.xataka.com/opinion/yo-no-odio-navidad-vigo-me-ha-obligado-a-hacerlo",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T17:01:11+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Corea del Norte abolió los impuestos en 1974, así que Kim Jong-un ha encontrado otra fuente para financiar 10 barcos de guerra en cinco años: el móvil de sus ciudadanos",
+   "enlace": "https://www.xataka.com/magnet/corea-norte-abolio-impuestos-1974-asi-que-kim-jong-ha-encontrado-otra-fuente-para-financiar-10-barcos-guerra-cinco-anos-movil-sus-ciudadanos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T16:31:13+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Comer mejor o 2.000 pasos más al día: si solo pudieras mejorar una cosa, la ciencia tiene una candidata",
+   "enlace": "https://www.xataka.com/medicina-y-salud/dieta-ejercicio-ciencia-sugiere-que-pesa-para-vivir-anos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T15:31:12+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+   "enlace": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T15:01:10+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "The Snap Specs are a disaster",
+   "enlace": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-19T14:56:33+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La UE prohibirá en 2027 vender champús, geles y otros cosméticos con aclarado que contengan ciertos microplásticos",
+   "enlace": "https://www.xataka.com/ecologia-y-naturaleza/ue-prohibira-2027-vender-champus-geles-otros-cosmeticos-aclarado-que-contengan-ciertos-microplasticos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T14:45:17+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "He probado la cámara del Huawei Mate 90 Pro Max: uno de los mejores zooms que he visto, para quien sepa lo que busca",
+   "enlace": "https://www.xataka.com/analisis/he-probado-camara-huawei-mate-90-pro-max-uno-mejores-zooms-que-he-visto-para-quien-sepa-que-busca",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T14:31:10+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La Estación Espacial Internacional tiene los días contados y su relevo privado ya está vendiendo asientos a astronautas",
+   "enlace": "https://www.xataka.com/espacio/estaciones-espaciales-comerciales-no-estan-listas-buscan-clientes",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T14:01:14+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "León quiere fabricar 140.000 toneladas de metanol verde al año. Para conseguirlo ha fichado a una empresa de Bill Gates",
+   "enlace": "https://www.xataka.com/energia/leon-quiere-fabricar-140-000-toneladas-metanol-verde-al-ano-para-conseguirlo-ha-fichado-a-empresa-bill-gates",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T13:33:10+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La empresa de mensajería GLS sufre un ciberataque que expone datos personales de proveedores y destinatarios",
+   "enlace": "https://www.europapress.es/economia/noticia-empresa-mensajeria-gls-sufre-ciberataque-expone-datos-personales-proveedores-destinatarios-20261219141336.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-19T13:13:36+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "China dice tener tierras raras para \"miles de años\", pero su verdadera ventaja está en las fábricas",
+   "enlace": "https://www.xataka.com/materiales/gran-tesoro-china-no-sus-robots-sus-astilleros-militares-esta-sus-pies-hay-reservas-para-miles-anos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-19T13:00:00+00:00",
+   "categoria": "tecnologicas"
+  },
   {
    "titular": "El TC establece que la exclusión de la custodia compartida en casos de violencia doméstica o de género no puede ser automática | FAMILIA",
    "enlace": "https://noticias.juridicas.com/actualidad/jurisprudencia/21448-el-tc-establece-que-la-exclusion-de-la-custodia-compartida-en-casos-de-violencia-domestica-o-de-genero-no-puede-ser-automatica/",
@@ -11,32 +251,11 @@
    "sin_fecha": true
   },
   {
-   "titular": "El pueblo de Aragón de 271 habitantes donde el Gordo de Navidad tocó a todos menos a un vecino",
-   "enlace": "https://www.xataka.com/magnet/pueblo-aragon-271-habitantes-donde-gordo-navidad-toco-a-todos-a-vecino",
-   "fuente": "Xataka",
-   "fecha": "2026-12-19T11:31:07+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "España vive una oleada de ciberataques, así que un dev ha hecho un registro público para seguirlos todos",
-   "enlace": "https://www.xataka.com/seguridad/espana-vive-oleada-ciberataques-asi-que-dev-ha-hecho-registro-publico-para-seguirlos-todos",
-   "fuente": "Xataka",
-   "fecha": "2026-12-19T11:01:10+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Tiene 8.700 kilómetros, amarra en cuatro puntos de España y estará listo en junio de 2027: es el cable submarino Medusa",
-   "enlace": "https://www.xataka.com/telecomunicaciones/tiene-8-700-kilometros-amarra-cuatro-puntos-espana-estara-listo-junio-2027-cable-submarino-medusa",
-   "fuente": "Xataka",
-   "fecha": "2026-12-19T10:31:10+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "La IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
-   "enlace": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
-   "fuente": "Xataka",
-   "fecha": "2026-12-19T10:03:11+00:00",
-   "categoria": "tecnologicas"
+   "titular": "Más de 2.000 candidatos se examinan para 144 plazas de Renfe de operadores de centros de gestión y operaciones",
+   "enlace": "https://www.europapress.es/economia/transportes-00343/noticia-mas-2000-candidatos-examinan-144-plazas-renfe-operadores-centros-gestion-operaciones-20261219123757.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-19T11:37:57+00:00",
+   "categoria": "economicas"
   },
   {
    "titular": "La empresa cierra sin pagar las nóminas ni la indemnización: el Estatuto de los Trabajadores obliga al Fogasa a pagarlas, con estos límites",
@@ -46,13 +265,6 @@
    "categoria": "economicas"
   },
   {
-   "titular": "La bestial subida de los precios en la cesta de la compra tras la pandemia, en un mapa",
-   "enlace": "https://www.xataka.com/magnet/bestial-subida-precios-cesta-compra-pandemia-mapa",
-   "fuente": "Xataka",
-   "fecha": "2026-12-19T09:01:09+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\"",
    "enlace": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
    "fuente": "Xataka",
@@ -60,18 +272,18 @@
    "categoria": "ia"
   },
   {
-   "titular": "En 1158 nadie quería defender un castillo de Toledo. La solución fue convertir a unos monjes en guerreros",
-   "enlace": "https://www.xataka.com/magnet/manuscrito-que-puso-a-unos-monjes-pie-guerra-llega-a-almagro-868-anos-despues",
-   "fuente": "Xataka",
-   "fecha": "2026-12-19T07:00:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "En silencio, Google se está cargando la búsqueda anónima en internet 28 años después",
    "enlace": "https://www.xataka.com/servicios/silencio-google-se-esta-cargando-busqueda-anonima-internet-28-anos-despues",
    "fuente": "Xataka",
    "fecha": "2026-12-19T06:52:18+00:00",
    "categoria": "ia"
+  },
+  {
+   "titular": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+   "enlace": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+   "fuente": "The Verge (EN)",
+   "fecha": "2026-12-19T00:03:49+00:00",
+   "categoria": "tecnologicas"
   },
   {
    "titular": "Renfe sufre un nuevo ciberataque y confirma el robo de datos a usuarios",
@@ -99,13 +311,6 @@
    "enlace": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
    "fuente": "The Verge (EN)",
    "fecha": "2026-12-18T23:04:08+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "GLS y Chollometro han confirmado brechas de datos en plena campaña navideña. Un caramelo para los ciberdelincuentes",
-   "enlace": "https://www.xataka.com/seguridad/gls-chollometro-han-confirmado-brechas-datos-plena-campana-navidena-caramelo-para-ciberdelincuentes",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T23:00:00+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -179,7 +384,7 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google un sustituto que apunta directamente a Claude Opus 5.5",
+   "titular": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que apunta directamente a Claude Opus 5.5",
    "enlace": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
    "fuente": "Xataka",
    "fecha": "2026-12-18T21:28:00+00:00",
@@ -193,13 +398,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "Fabricar cemento genera grandes cantidades de CO₂, así que unos investigadores han hallado la manera de reciclar el endurecido",
-   "enlace": "https://www.xataka.com/materiales/fabricar-cemento-genera-grandes-cantidades-co2-unos-investigadores-han-probado-forma-reciclar-usado-calentarlo-a-1-800-c",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T20:03:11+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación",
    "enlace": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion/",
    "fuente": "Hipertextual",
@@ -207,74 +405,11 @@
    "categoria": "ia"
   },
   {
-   "titular": "China consigue mantener un plasma a 10 millones de grados durante más de cinco horas: la fusión nuclear acaba de superar otra barrera",
-   "enlace": "https://www.xataka.com/energia/china-consigue-mantener-plasma-a-10-millones-grados-durante-cinco-horas-fusion-nuclear-acaba-superar-otra-barrera",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T19:01:08+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Renfe confirma el robo de datos de usuarios tras detectar un ciberataque el pasado lunes",
-   "enlace": "https://www.xataka.com/seguridad/renfe-confirma-robo-datos-usuarios-detectar-ciberataque-pasado-lunes",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T18:59:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "The Snap Specs are a disaster",
-   "enlace": "https://www.theverge.com/tech/1058099/snap-specs-review-ar-smart-glasses",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-18T18:26:10+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Samsung ha descubierto una mina de oro en sus televisores: ganar dinero con TizenOS incluso cuando los vende la competencia",
-   "enlace": "https://www.xataka.com/televisores/samsung-ha-descubierto-mina-oro-sus-televisores-ganar-dinero-tizenos-incluso-cuando-vende-competencia",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T18:08:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho",
-   "enlace": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T18:01:08+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "A new era of meaner, stealthier payment card skimming attacks is dawning",
-   "enlace": "https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/",
-   "fuente": "Ars Technica (EN)",
-   "fecha": "2026-12-18T17:23:52+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "El Ibex 35 cierra la semana plano en los 19.000 puntos (-0,2%), con el crudo en 90 dólares el barril",
    "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-cierra-semana-plano-19000-puntos-02-crudo-90-dolares-barril-20261218180540.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-18T17:05:40+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "Estamos normalizando que cada semana se filtren nuestros datos y no deberíamos hacerlo",
-   "enlace": "https://www.xataka.com/opinion/estamos-normalizando-que-cada-semana-se-filtren-nuestros-datos-no-deberiamos-hacerlo",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T17:01:11+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "OpenAI incorpora la entrada de vídeo en tiempo real en los chats de voz con ChatGPT con el modelo GPT-Live-1.2",
-   "enlace": "https://www.europapress.es/portaltic/sector/noticia-openai-incorpora-entrada-video-tiempo-real-chats-voz-chatgpt-modelo-gpt-live-12-20261218175532.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T16:55:32+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Haier se estrena en España con cafeteras automáticas: así es la I-Master Compact 5 por 299 euros",
-   "enlace": "https://www.xataka.com/otros-dispositivos/haier-se-estrena-espana-cafeteras-automaticas-asi-i-master-compact-5-299-euros",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T16:15:14+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "OpenAI adds live video chat to ChatGPT",
@@ -291,60 +426,11 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros",
-   "enlace": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T15:30:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Foment reclama a Feijóo que reforme la financiación y arregle Rodalies",
    "enlace": "https://www.expansion.com/catalunya/2026/12/18/foment-reclama-feijoo-reforme-financiacion-arregle-rodalies.html",
    "fuente": "Expansión",
    "fecha": "2026-12-18T15:11:09+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "Cuando un fan de Lego se puso a montar su set de ‘El Señor de los Anillos’, se topó con algo extraño: una \"Memory Card\"",
-   "enlace": "https://www.xataka.com/literatura-comics-y-juegos/cuando-fan-lego-se-puso-a-montar-su-set-senor-anillos-se-topo-algo-extrano-memory-card",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T15:10:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "“Entran en una pescadería y no tienen ni idea”: el divorcio de los jóvenes y el pescado no va de gustos, va de educación",
-   "enlace": "https://www.xataka.com/magnet/markel-pescadero-20-anos-jovenes-no-saben-que-pedir-pescaderia-eso-van-a-mercadona-compran-bandeja",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T15:00:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "50 millones de móviles tendrán RAM reacondicionada en 2027. Ya sabes por qué",
-   "enlace": "https://www.xataka.com/moviles/50-millones-moviles-tendran-ram-reacondicionada-2027-sabes-que",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T14:31:17+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Leaked specs reveal a better processor and battery life for the Google Pixel 11a",
-   "enlace": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-18T14:18:28+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Agustín Conde, secretario de Defensa español: “Hoy el salario mínimo de cualquier oficio civil gana más que un soldado que se juega la vida”",
-   "enlace": "https://www.xataka.com/magnet/agustin-conde-secretario-defensa-espanol-hoy-salario-minimo-cualquier-oficio-civil-gana-que-soldado-que-se-juega-vida",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T14:14:05+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Europa ya está trabajando en una red rival de Starlink y uno de sus creadores aseguran que también plantará cara a la red militar de Elon Musk",
-   "enlace": "https://www.xataka.com/espacio/europa-esta-trabajando-red-rival-starlink-uno-sus-creadores-aseguran-que-tambien-plantara-cara-a-red-militar-elon-musk",
-   "fuente": "Xataka",
-   "fecha": "2026-12-18T14:08:07+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado",
@@ -368,13 +454,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "Microsoft recomienda reinstalar Windows 11 tras un fallo con la actualización de diciembre",
-   "enlace": "https://www.europapress.es/portaltic/software/noticia-microsoft-recomienda-reinstalar-windows-11-fallo-actualizacion-diciembre-20261218140408.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T13:04:08+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Salvador del Rey, la huella imborrable de un maestro |",
    "enlace": "https://noticias.juridicas.com/actualidad/noticias/21447-salvador-del-rey-la-huella-imborrable-de-un-maestro/",
    "fuente": "Noticias Jurídicas",
@@ -396,27 +475,6 @@
    "fuente": "Expansión",
    "fecha": "2026-12-18T12:04:02+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "TP-Link changed its name to Arqorem in the US",
-   "enlace": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
-   "fuente": "The Verge (EN)",
-   "fecha": "2026-12-18T11:55:56+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "V-Valley cierra \"un año récord\" en España y acelera su estrategia para 2027 en AI Factories, energía verde y robótica",
-   "enlace": "https://www.europapress.es/portaltic/empresas/noticia-valley-cierra-ano-record-espana-acelera-estrategia-2027-ai-factories-energia-verde-robotica-20261218125257.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T11:52:57+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Tecnología de inspiración cuántica para la gestión de recursos: 16 minutos para planificar los turnos del 061 de Galicia",
-   "enlace": "https://www.europapress.es/portaltic/empresas/noticia-tecnologia-inspiracion-cuantica-gestion-recursos-16-minutos-planificar-turnos-061-galicia-20261218124936.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-18T11:49:36+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "Elizabeth Holmes, fundadora de Theranos y condenada por fraude, pide a un tribunal de EEUU que anule su sentencia",
@@ -685,13 +743,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "El magistrado Elías Gadea solicita personarse como acusación en el caso de Leire Díez",
-   "enlace": "https://www.expansion.com/economia/2026/12/17/magistrado-elias-gadea-solicita-personarse-acusacion-caso-leire-diez.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T18:14:11+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "Lovable now lets you vibe-code native iOS and Android apps",
    "enlace": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
    "fuente": "TechCrunch (EN)",
@@ -727,13 +778,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "Concluye la primera reunión del traspaso de poderes sin que el Gobierno entregue ningún documento a PP y Vox",
-   "enlace": "https://www.expansion.com/economia/2026/12/17/concluye-primera-reunion-traspaso-poderes-gobierno-entregue-documento-pp-vox.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-17T17:33:15+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "Moderna se dispara en bolsa tras dar otro paso hacia una vacuna ARNm capaz de curar el cáncer de vejiga",
    "enlace": "https://www.xataka.com/medicina-y-salud/vacuna-arnm-disenada-ia-promete-revolucionar-cancer-vejiga-mercado-ha-celebrado",
    "fuente": "Xataka",
@@ -755,13 +799,6 @@
    "categoria": "ia"
   },
   {
-   "titular": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-   "enlace": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-17T14:30:22+00:00",
-   "categoria": "ia"
-  },
-  {
    "titular": "El CGPJ aprueba el Plan Docente de Formación Inicial para el curso 2027-2028 de la Escuela Judicial | CURSO JUDICIAL",
    "enlace": "https://noticias.juridicas.com/actualidad/noticias/21445-el-cgpj-aprueba-el-plan-docente-de-formacion-inicial-para-el-curso-2027-2028-de-la-escuela-judicial/",
    "fuente": "Noticias Jurídicas",
@@ -774,55 +811,6 @@
    "enlace": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
    "fuente": "Xataka",
    "fecha": "2026-12-17T12:30:00+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "La gasolina encadena su undécima semana de caídas y ya acumula un abaratamiento más del 25%",
-   "enlace": "https://www.europapress.es/economia/energia-00341/noticia-gasolina-encadena-undecima-semana-caidas-ya-acumula-abaratamiento-mas-25-20261217124854.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T11:48:54+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
-   "enlace": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
-   "fuente": "Xataka",
-   "fecha": "2026-12-17T11:43:48+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "He probado el Plaud One y me ha convencido por lo que menos presume: graba, transcribe y resume mejor que ningún asistente de voz",
-   "enlace": "https://www.xataka.com/analisis/plaud-one-analisis-prometia-simplemente-habla-que-mejor-hace-grabar",
-   "fuente": "Xataka",
-   "fecha": "2026-12-17T11:02:01+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "La tasa de inflación de la eurozona se moderó al 3,7% en noviembre",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-tasa-inflacion-eurozona-modero-37-noviembre-20261217112632.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-17T10:26:32+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "These 10 charts show what changed in AI in 2026",
-   "enlace": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-   "fuente": "MIT Technology Review (EN)",
-   "fecha": "2026-12-17T09:40:09+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "La UE advierte de más ciberataques con IA en Navidad: \"Los agentes de IA no se toman vacaciones\"",
-   "enlace": "https://www.xataka.com/seguridad/ue-advierte-ciberataques-ia-navidad-agentes-ia-no-se-toman-vacaciones",
-   "fuente": "Xataka",
-   "fecha": "2026-12-17T06:39:38+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "La NASA y los departamentos de Justicia y de Energía de EEUU, nuevas víctimas de ciberataques asistidos con IA",
-   "enlace": "https://www.xataka.com/seguridad/nasa-departamentos-justicia-energia-eeuu-nuevas-victimas-ciberataques-asistidos-ia",
-   "fuente": "Xataka",
-   "fecha": "2026-12-17T06:12:00+00:00",
    "categoria": "ia"
   },
   {
