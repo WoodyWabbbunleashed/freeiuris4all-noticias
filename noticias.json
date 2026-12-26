@@ -1,13 +1,134 @@
 {
- "actualizado": "2026-12-25T13:43:00+00:00",
- "fuentes_caidas": [],
+ "actualizado": "2026-12-26T12:59:11+00:00",
+ "fuentes_caidas": [
+  "BOE"
+ ],
  "noticias": [
+  {
+   "titular": "Subirnos al nuevo Lepas L6 Súper Híbrido nos deja una cosa muy clara: sólo la Unión Europea puede frenar a la hermana de Omoda",
+   "enlace": "https://www.xataka.com/movilidad/lepas-l6-super-hibrido-opiniones-primera-toma-contacto-fotos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T12:00:35+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Si tu móvil es un Pixel, puede que quieras ver menos recomendaciones de Google. En pocos pasos las quitas todas",
+   "enlace": "https://www.xataka.com/moviles/tu-movil-pixel-puede-que-quieras-ver-recomendaciones-google-pocos-pasos-quitas-todas",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T11:02:28+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Ryanair lanza una oferta de más de 20 millones de asientos para 2027 desde 39,99 euros",
+   "enlace": "https://www.europapress.es/economia/noticia-ryanair-lanza-oferta-mas-20-millones-asientos-2027-3999-euros-20261226114102.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-26T10:41:02+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+   "enlace": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T10:00:29+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "La paradoja de la innovación europea, en un mapa: tiene ciencia pero faltan empresas",
+   "enlace": "https://www.xataka.com/empresas-y-economia/paradoja-innovacion-europea-mapa-tiene-ciencia-faltan-empresas",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T09:00:27+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Microsoft lleva 15 años frenando los SSD: Windows 11 prepara su driver NVMe nativo con hasta un 65% más de velocidad",
+   "enlace": "https://www.xataka.com/aplicaciones/microsoft-lleva-15-anos-frenando-ssd-windows-11-prepara-su-driver-nvme-nativo-65-velocidad",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T08:43:03+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Iberia e Ikea confirman la pesadilla en Navidad por los ciberataques: una maleta perdida o una reseña pueden acabar en fraude",
+   "enlace": "https://www.xataka.com/seguridad/iberia-e-ikea-confirman-pesadilla-navidad-ambos-ciberataques-dejan-expuestos-datos-clientes",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T07:33:00+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Casi todos los PC de los 90 tenían un botón \"Turbo\". Su función original era hacerlos más lentos",
+   "enlace": "https://www.xataka.com/historia-tecnologica/casi-todos-pc-90-tenian-boton-turbo-su-funcion-original-era-hacerlos-lentos",
+   "fuente": "Xataka",
+   "fecha": "2026-12-26T07:00:27+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Los regalos que nadie quiere",
+   "enlace": "https://www.expansion.com/economia/2026/12/26/regalos-nadie-quiere.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-26T06:15:22+00:00",
+   "categoria": "economicas"
+  },
   {
    "titular": "Jensen Huang and the dark side of the founder myth",
    "enlace": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
    "fuente": "The Verge (EN)",
-   "fecha": "2026-12-25T13:19:01+00:00",
+   "fecha": "2026-12-26T02:00:37+00:00",
    "categoria": "tecnologicas"
+  },
+  {
+   "titular": "2026 was the year AI pace-quitting became a thing",
+   "enlace": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+   "fuente": "TechCrunch (EN)",
+   "fecha": "2026-12-25T23:25:29+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "Vivienda 2027: Bajará el ritmo por el freno del crédito y la incertidumbre regulatoria",
+   "enlace": "https://www.expansion.com/economia/2026/12/26/vivienda-2027-bajara-ritmo-freno-credito-incertidumbre-regulatoria.html",
+   "fuente": "Expansión",
+   "fecha": "2026-12-25T23:15:25+00:00",
+   "categoria": "economicas"
+  },
+  {
+   "titular": "Cada vez somos padres más tarde y eso está teniendo un coste enorme que solemos pasar por alto: la \"abuelidad\"",
+   "enlace": "https://www.xataka.com/magnet/cada-vez-somos-padres-tarde-eso-esta-teniendo-coste-enorme-que-solemos-pasar-alto-abuelidad",
+   "fuente": "Xataka",
+   "fecha": "2026-12-25T19:00:26+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Aurora Depares, dueña del videoclub más antiguo de España: \"Yo soy una persona muy testaruda y me gusta mucho lo que hago\"",
+   "enlace": "https://www.xataka.com/cine-y-tv/aurora-depares-duena-videoclub-antiguo-espana-yo-soy-persona-muy-testaruda-me-gusta-mucho-que-hago",
+   "fuente": "Xataka",
+   "fecha": "2026-12-25T17:30:24+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "\"Estábamos abocados al cierre\": las mercerías y ferreterías que han sobrevivido gracias a 700.000 seguidores en Instagram",
+   "enlace": "https://www.xataka.com/magnet/estabamos-abocados-al-cierre-mercerias-ferreterias-que-han-sobrevivido-gracias-a-700-000-seguidores-instagram",
+   "fuente": "Xataka",
+   "fecha": "2026-12-25T16:00:26+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "El \"síndrome del corazón festivo\" existe, y justo es en Navidad donde es más probable que se sufra",
+   "enlace": "https://www.xataka.com/medicina-y-salud/sindrome-corazon-festivo-existe-justo-navidad-donde-probable-que-se-sufra",
+   "fuente": "Xataka",
+   "fecha": "2026-12-25T15:00:31+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
+   "titular": "Que le roben tus datos a una empresa tiene un castigo ejemplar (sobre el papel): esto es lo que dice la ley",
+   "enlace": "https://www.xataka.com/seguridad/que-le-roben-tus-datos-a-empresa-tiene-castigo-ejemplar-papel-esto-que-dice-ley",
+   "fuente": "Xataka",
+   "fecha": "2026-12-25T14:00:27+00:00",
+   "categoria": "ia"
+  },
+  {
+   "titular": "CC.OO. celebra el \"amplio\" seguimiento de la primera jornada de huelga de los 'riders'",
+   "enlace": "https://www.europapress.es/economia/laboral-00346/noticia-ccoo-celebra-amplio-seguimiento-primera-jornada-huelga-riders-20261225140801.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-25T13:08:01+00:00",
+   "categoria": "economicas"
   },
   {
    "titular": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
@@ -31,10 +152,10 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "Alguien ha calculado cuánto se está invirtiendo este año en ladrillo en España y se ha encontrado con un récord de 16.300 millones",
+   "titular": "El ladrillo se ha convertido en el refugio de las grandes fortunas. Y eso ha disparado la inversión inmobiliaria a cifras récord",
    "enlace": "https://www.xataka.com/magnet/alguien-ha-calculado-cuanto-se-esta-invirtiendo-este-ano-ladrillo-espana-se-ha-encontrado-record-16-300-millones",
    "fuente": "Xataka",
-   "fecha": "2026-12-25T11:30:29+00:00",
+   "fecha": "2026-12-25T11:30:00+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -66,10 +187,10 @@
    "categoria": "economicas"
   },
   {
-   "titular": "El origen de los árboles de Navidad con luces: una campaña de marketing de 1882 para meter la electricidad en los hogares",
+   "titular": "En 1882 la electricidad necesitaba demostrar que era segura. Así que en EEUU alguien se inventó el árbol de Navidad luminoso",
    "enlace": "https://www.xataka.com/magnet/origen-arboles-navidad-luces-campana-marketing-1882-para-meter-electricidad-hogares",
    "fuente": "Xataka",
-   "fecha": "2026-12-25T09:00:27+00:00",
+   "fecha": "2026-12-25T09:00:00+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -122,34 +243,6 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "La invención del panettone: la obsesión de España por el dulce italiano ya le pisa los talones al tradicional roscón",
-   "enlace": "https://www.xataka.com/magnet/invencion-panettone-obsesion-espana-dulce-italiano-le-pisa-talones-al-tradicional-roscon",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T18:00:30+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Aparta, Rudolph, que llegan los ciervos que brillan de verdad",
-   "enlace": "https://www.xataka.com/ecologia-y-naturaleza/aparta-rudolph-que-llegan-ciervos-que-brillan-verdad",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T17:30:28+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Buscaban un caza perdido en 1962 y encontraron una goleta intacta que se hundió en 1880 con 2.000 barriles de pólvora",
-   "enlace": "https://www.xataka.com/magnet/buscaban-caza-perdido-1962-encontraron-goleta-intacta-que-se-hundio-1880-2-000-barriles-polvora",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T17:00:32+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta por vulnerar la privacidad",
-   "enlace": "https://www.xataka.com/otros-dispositivos/paises-bajos-prohibe-gafas-inteligentes-meta-vulnerar-privacidad",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T16:44:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Why tech made us feel insane this year",
    "enlace": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
    "fuente": "TechCrunch (EN)",
@@ -157,32 +250,11 @@
    "categoria": "ia"
   },
   {
-   "titular": "La psicología tiene claro por qué volvemos siempre a las mismas películas de Navidad y no es solo por la nostalgia",
-   "enlace": "https://www.xataka.com/investigacion/psicologia-tiene-claro-que-volvemos-siempre-a-mismas-peliculas-navidad-no-solo-nostalgia",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T16:00:31+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "SpaceX admite que frenó Starlink en Ucrania: supuestamente se estaban saltando las normas, pero Ucrania lo niega",
-   "enlace": "https://www.xataka.com/espacio/spacex-admite-que-freno-starlink-ucrania-supuestamente-se-estaban-saltando-normas-ucrania-niega",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T15:30:32+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
    "enlace": "https://www.europapress.es/economia/noticia-paises-bajos-prohibe-meta-vender-gafas-inteligentes-pais-20261224162120.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-24T15:21:20+00:00",
    "categoria": "economicas"
-  },
-  {
-   "titular": "Xiaomi 18 Pro Max, análisis: un telefonazo que se gana las miradas por detrás y el respeto por delante",
-   "enlace": "https://www.xataka.com/analisis/xiaomi-18-pro-max-analisis-caracteristicas-precio-especificaciones",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T15:00:30+00:00",
-   "categoria": "tecnologicas"
   },
   {
    "titular": "Popular to-do app Things now works with ChatGPT and Claude",
@@ -199,13 +271,6 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Deborah Wells, psicóloga experta en comportamiento animal: “Los perros pueden vivir las fiestas navideñas de una forma mucho menos positiva que sus dueños”",
-   "enlace": "https://www.xataka.com/magnet/deborah-wells-psicologa-experta-comportamiento-animal-perros-pueden-vivir-fiestas-navidenas-forma-mucho-positiva-que-sus-duenos",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T14:00:25+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "El Ibex 35 prolonga el 'rally navideño' y despide la semana por encima de 19.500 puntos",
    "enlace": "https://www.europapress.es/economia/bolsa-00348/noticia-ibex-35-anota-subida-035-sesion-consolida-encima-19500-puntos-20261224143058.html",
    "fuente": "Europa Press",
@@ -220,31 +285,10 @@
    "categoria": "tecnologicas"
   },
   {
-   "titular": "Da exactamente igual que los coches incendiados en Gijón sean eléctricos o no",
-   "enlace": "https://www.xataka.com/opinion/da-exactamente-igual-que-coches-incendiados-gijon-sean-electricos-no",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T13:00:31+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
    "titular": "Meta ordered to stop selling smart glasses in the Netherlands",
    "enlace": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
    "fuente": "The Verge (EN)",
    "fecha": "2026-12-24T12:34:55+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Spotify no funciona: los usuarios reportan una caída en plena Nochebuena [Actualización]",
-   "enlace": "https://www.xataka.com/servicios/spotify-no-funciona-usuarios-reportan-caida-plena-nochebuena",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T12:24:00+00:00",
-   "categoria": "tecnologicas"
-  },
-  {
-   "titular": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
-   "enlace": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
-   "fuente": "Xataka",
-   "fecha": "2026-12-24T12:00:26+00:00",
    "categoria": "tecnologicas"
   },
   {
@@ -542,6 +586,13 @@
    "categoria": "ia"
   },
   {
+   "titular": "Samsung Display adelanta su nuevo panel QD-OLED de hasta 5.200 nits con tecnología 'Nano Gap' y estrena el formato de 83",
+   "enlace": "https://www.europapress.es/portaltic/gadgets/noticia-samsung-display-adelanta-nuevo-panel-qd-oled-5200-nits-tecnologia-nano-gap-estrena-formato-83-20261223152808.html",
+   "fuente": "Europa Press",
+   "fecha": "2026-12-23T14:28:08+00:00",
+   "categoria": "tecnologicas"
+  },
+  {
    "titular": "Garantía de la prestación del servicio público encomendado a RTVE | RTVE",
    "enlace": "https://noticias.juridicas.com/actualidad/noticias/21458-garantia-de-la-prestacion-del-servicio-publico-encomendado-a-rtve/",
    "fuente": "Noticias Jurídicas",
@@ -622,38 +673,10 @@
    "categoria": "economicas"
   },
   {
-   "titular": "Sólo el 3,2% de los trabajadores secundó la huelga general del 11-N, según datos oficiales",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/3-2-trabajadores-secundo-huelga-general-11-n-datos-oficiales.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T09:53:39+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
-   "enlace": "https://www.expansion.com/economia/2026/12/23/inflacion-industrial-modera-19-6-noviembre-abaratamiento-refino-petroleo.html",
-   "fuente": "Expansión",
-   "fecha": "2026-12-23T08:32:32+00:00",
-   "categoria": "economicas"
-  },
-  {
    "titular": "S&P 'pone nota' por primera vez a Aena y le asigna una calificación de 'AA-' con perspectiva estable",
    "enlace": "https://www.europapress.es/economia/noticia-sp-pone-nota-primera-vez-aena-le-asigna-calificacion-aa-perspectiva-estable-20261223091203.html",
    "fuente": "Europa Press",
    "fecha": "2026-12-23T08:12:03+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "La inflación industrial se modera al 19,6% en noviembre por el abaratamiento del refino de petróleo",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-inflacion-industrial-modera-196-noviembre-abaratamiento-refino-petroleo-20261223090031.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T08:00:31+00:00",
-   "categoria": "economicas"
-  },
-  {
-   "titular": "El PIB creció un 0,7% en verano, una décima más de lo esperado, tras acelerarse el gasto público",
-   "enlace": "https://www.europapress.es/economia/macroeconomia-00338/noticia-pib-crecio-07-verano-decima-mas-esperado-acelerarse-gasto-publico-20261223090021.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T08:00:21+00:00",
    "categoria": "economicas"
   },
   {
@@ -662,13 +685,6 @@
    "fuente": "Xataka",
    "fecha": "2026-12-23T08:00:00+00:00",
    "categoria": "ia"
-  },
-  {
-   "titular": "Tess Defence entrega 16 nuevos vehículos 8x8 VCR al Ministerio de Defensa y llega a las 145 unidades",
-   "enlace": "https://www.europapress.es/economia/noticia-tess-defence-entrega-16-nuevos-vehiculos-8x8-vcr-ministerio-defensa-llega-145-unidades-20261223085559.html",
-   "fuente": "Europa Press",
-   "fecha": "2026-12-23T07:55:59+00:00",
-   "categoria": "economicas"
   },
   {
    "titular": "Ley 4/2026, de 13 de noviembre, de incremento del importe de las plazas y servicios en los conciertos sociales y convenios de los sectores de personas mayores.",
@@ -924,20 +940,6 @@
    "enlace": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
    "fuente": "Xataka",
    "fecha": "2026-12-21T22:01:11+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-   "enlace": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-21T21:55:48+00:00",
-   "categoria": "ia"
-  },
-  {
-   "titular": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-   "enlace": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-   "fuente": "TechCrunch (EN)",
-   "fecha": "2026-12-21T21:35:40+00:00",
    "categoria": "ia"
   },
   {
